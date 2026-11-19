@@ -292,3 +292,12 @@ CREATE TABLE dbo.Events_IS (
     FOREIGN KEY (DateId) REFERENCES dbo.EventDates_IS(DateId)
 );
 GO
+
+ALTER TABLE dbo.Quotes_python ALTER COLUMN QuotedExternalId BIGINT NOT NULL;
+ALTER TABLE dbo.Quotes_IS ALTER COLUMN QuotedExternalId BIGINT NOT NULL;
+GO
+
+# dummy user
+INSERT INTO dbo.Users_python (UserId, UserCreationDate, Username, FollowerCount, FollowingCount, ProfileUrl)
+VALUES (-1, NULL, NULL, NULL, NULL, NULL);
+GO
