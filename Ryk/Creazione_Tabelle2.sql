@@ -36,7 +36,7 @@ GO
 CREATE TABLE dbo.Media_python (
     MediaId      INT             NOT NULL,
     MediaFormat  NVARCHAR(10)    NULL,
-    MediaSize    SMALLINT        NULL,
+    MediaSize    FLOAT        NULL,
 
     PRIMARY KEY (MediaId)
 );
