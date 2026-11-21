@@ -50,6 +50,7 @@ CREATE TABLE dbo.Truths_python (
     LikeCount        INT             NULL,
     RetruthCount     INT             NULL,
     ReplyCount       INT             NULL,
+    OriginalTruth    BIGINT          NULL,
     TruthRetruthed   BIGINT          NULL,
     Category         NVARCHAR(100)   NULL,
 
@@ -144,6 +145,7 @@ CREATE TABLE dbo.Truths_IS (
     LikeCount        INT             NULL,
     RetruthCount     INT             NULL,
     ReplyCount       INT             NULL,
+    OriginalTruth    BIGINT          NULL,
     TruthRetruthed   BIGINT          NULL,
     Category         NVARCHAR(100)   NULL,
 
