@@ -130,7 +130,7 @@ GO
 CREATE TABLE dbo.Media_IS (
     MediaId      INT             NOT NULL,
     MediaFormat  NVARCHAR(10)    NULL,
-    MediaSize    SMALLINT        NULL,
+    MediaSize    FLOAT        NULL,
 
     PRIMARY KEY (MediaId)
 );
@@ -182,10 +182,10 @@ CREATE TABLE dbo.Events_IS (
     EventType         VARCHAR(3)  NULL,
 
     PRIMARY KEY (EventId),
-    FOREIGN KEY (UserId) REFERENCES dbo.Users_python(UserId),
-    FOREIGN KEY (AuthorId) REFERENCES dbo.Users_python(UserId),
-    FOREIGN KEY (TruthId) REFERENCES dbo.Truths_python(TruthId),
-    FOREIGN KEY (DateId) REFERENCES dbo.EventDates_python(DateId)
+    FOREIGN KEY (UserId) REFERENCES dbo.Users_IS(UserId),
+    FOREIGN KEY (AuthorId) REFERENCES dbo.Users_IS(UserId),
+    FOREIGN KEY (TruthId) REFERENCES dbo.Truths_IS(TruthId),
+    FOREIGN KEY (DateId) REFERENCES dbo.EventDates_IS(DateId)
 );
 GO
 
