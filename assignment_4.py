@@ -38,7 +38,9 @@ with open(
         "user_id",
         "DateId",
         "EventTime",
-        "author"
+        "author",
+        'hashtag',
+        'MediaSizeMB'
     ]
 
     with open(
@@ -101,69 +103,10 @@ def leggi_csv(nome_file):
         return list(csv.DictReader(file))
 
 events = leggi_csv("events.csv")
-hashtags = leggi_csv("hashtags.csv")
-media = leggi_csv("media.csv")
 truths = leggi_csv("truths.csv")
 users = leggi_csv("users.csv")
 
-
-def crea_tabella_ponte(
-    file_input,
-    file_output,
-    colonna_input_1,
-    colonna_input_2,
-    colonna_output_1,
-    colonna_output_2
-):
-    with open(
-        cartella / file_input, "r"
-    ) as file_letto:
-
-        lettore = csv.DictReader(file_letto)
-
-        with open(
-            cartella_output / file_output, "w"
-        ) as file_scritto:
-
-            colonne = [colonna_output_1, colonna_output_2]
-
-            scrittore = csv.DictWriter(
-                file_scritto,
-                fieldnames=colonne
-            )
-
-            scrittore.writeheader()
-
-            for riga in lettore:
-                primo_id = riga[colonna_input_1]
-                secondo_id = riga[colonna_input_2]
-
-                if primo_id != "" and secondo_id != "":
-                    scrittore.writerow({
-                        colonna_output_1: primo_id,
-                        colonna_output_2: secondo_id
-                    })
-
-
-crea_tabella_ponte(
-    "media.csv",
-    "TruthMedia.csv",
-    "id_media",
-    "truth_id",
-    "MediaId",
-    "TruthId"
-)
-
-crea_tabella_ponte(
-    "hashtags.csv",
-    "TruthHashtag.csv",
-    "id_hashtag",
-    "truth_id",
-    "HashtagId",
-    "TruthId"
-)
-
-# -------
+# ---
 
 def pulisci_csv(nome_file, colonna_id, colonne_da_rimuovere):
     file_originale = cartella / nome_file
@@ -212,17 +155,11 @@ def pulisci_csv(nome_file, colonna_id, colonne_da_rimuovere):
 
 
 pulisci_csv(
-    nome_file="media.csv",
-    colonna_id="id_media",
-    colonne_da_rimuovere=["truth_id"]
+    nome_file="truth_definitivo_con_categorie.csv",
+    colonna_id="truth_id",
+    colonne_da_rimuovere=['timestamp', 'stato', 'regione', 'post_timezone_et', 'like_count', 'retruth_count', 'reply_count', 'post_datetime']
 )
 
-pulisci_csv(
-    nome_file="hashtags.csv",
-    colonna_id="id_hashtag",
-    colonne_da_rimuovere=["truth_id", "stesso_id"]
-)
 
 # truths e users non cambiano: si copiano in punto_4
-shutil.copy(cartella / "truths.csv", cartella_output / "truths.csv")
 shutil.copy(cartella / "users.csv", cartella_output / "users.csv")

@@ -82,19 +82,6 @@ cursor.executemany(
     rows,
 )
 
-# Media
-rows = read_csv(BASE_DIR / "media.csv", [to_int, to_str, to_float])
-cursor.setinputsizes([
-    (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_WVARCHAR, 10, 0),
-    (pyodbc.SQL_DOUBLE, 0, 0),
-])
-
-cursor.executemany(
-    "INSERT INTO dbo.Media_python (MediaId, MediaFormat, MediaSize) "
-    "VALUES (?, ?, ?)",
-    rows,
-)
 
 # Users
 rows = read_csv(BASE_DIR / "users.csv", [to_int, to_str, to_int])
@@ -109,46 +96,33 @@ cursor.executemany(
     rows,
 )
 
-# Hashtags (CSV order: id_hashtag, first_seen, hashtag)
-rows = read_csv(BASE_DIR / "hashtags.csv", [to_int, to_int, to_str])
-cursor.setinputsizes([
-    (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_WVARCHAR, 512, 0),
-])
-cursor.executemany(
-    "INSERT INTO dbo.Hashtags_python (HashtagId, FirstSeen, HashtagName) "
-    "VALUES (?, ?, ?)",
-    rows,
-)
-
 # Truths
 rows = read_csv(
     BASE_DIR / "truths.csv",
-    [to_int, to_bool, to_bool, to_int, to_int, to_int, to_int, to_int, to_str],
+    [to_int, to_bool, to_bool, to_int, to_int, to_str, to_float, to_int, to_str],
 )
+# TruthId, IsRetruth, IsReply, TruthRetruthed, Category, OriginalTruth
+rows = [[r[0], r[1], r[2], r[4], r[8], r[7]] for r in rows]
+
 cursor.setinputsizes([
     (pyodbc.SQL_BIGINT, 0, 0),
     (pyodbc.SQL_BIT, 0, 0),
     (pyodbc.SQL_BIT, 0, 0),
-    (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_BIGINT, 0, 0),
     (pyodbc.SQL_BIGINT, 0, 0),
     (pyodbc.SQL_WVARCHAR, 100, 0),
+    (pyodbc.SQL_BIGINT, 0, 0),
 ])
 cursor.executemany(
     "INSERT INTO dbo.Truths_python "
-    "(TruthId, IsRetruth, IsReply, LikeCount, RetruthCount, ReplyCount, TruthRetruthed, Category, OriginalTruth) "
-    "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+    "(TruthId, IsRetruth, IsReply, TruthRetruthed, Category, OriginalTruth) "
+    "VALUES (?, ?, ?, ?, ?, ?)",
     rows,
 )
 
 # Events
 rows = read_csv(
     BASE_DIR / "events.csv",
-    [to_int, to_str, to_int, to_int, to_int, to_time_int, to_int],
+    [to_int, to_str, to_int, to_int, to_int, to_time_int, to_int, to_str, to_float],
 )
 cursor.setinputsizes([
     (pyodbc.SQL_INTEGER, 0, 0),
@@ -158,35 +132,17 @@ cursor.setinputsizes([
     (pyodbc.SQL_INTEGER, 0, 0),
     (pyodbc.SQL_INTEGER, 0, 0),
     (pyodbc.SQL_INTEGER, 0, 0),
+    (pyodbc.SQL_WVARCHAR, 512, 0),
+    (pyodbc.SQL_FLOAT, 0, 0),
+
 ])
 cursor.executemany(
     "INSERT INTO dbo.Events_python "
-    "(EventId, EventType, TruthId, UserId, DateId, EventDateTimeET, AuthorId) "
+    "(EventId, EventType, TruthId, UserId, DateId, EventDateTimeET, AuthorId, Hashtag, MediaSizeMB) "
     "VALUES (?, ?, ?, ?, ?, ?, ?)",
     rows,
 )
 
-# TruthHashtag
-rows = read_csv(BASE_DIR / "TruthHashtag.csv", [to_int, to_int])
-cursor.setinputsizes([
-    (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_BIGINT, 0, 0),
-])
-cursor.executemany(
-    "INSERT INTO dbo.TruthHashtag_python (HashtagId, TruthId) VALUES (?, ?)",
-    rows,
-)
-
-# TruthMedia
-rows = read_csv(BASE_DIR / "TruthMedia.csv", [to_int, to_int])
-cursor.setinputsizes([
-    (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_BIGINT, 0, 0),
-])
-cursor.executemany(
-    "INSERT INTO dbo.TruthMedia_python (MediaId, TruthId) VALUES (?, ?)",
-    rows,
-)
 
 conn.commit()
 cursor.close()

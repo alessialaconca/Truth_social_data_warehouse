@@ -1,6 +1,20 @@
 USE [Group_ID_14_DB];
 GO
 
+/* Rimozione tabelle Python (rispettando le dipendenze FK) */
+DROP TABLE IF EXISTS dbo.Events_python;
+DROP TABLE IF EXISTS dbo.Users_python;
+DROP TABLE IF EXISTS dbo.EventDates_python;
+DROP TABLE IF EXISTS dbo.Truths_python;
+GO
+
+/* Rimozione tabelle SSIS (rispettando le dipendenze FK) */
+DROP TABLE IF EXISTS dbo.Events_IS;
+DROP TABLE IF EXISTS dbo.Users_IS;
+DROP TABLE IF EXISTS dbo.EventDates_IS;
+DROP TABLE IF EXISTS dbo.Truths_IS;
+GO
+
 /* Python*/
 
 CREATE TABLE dbo.Users_python (
@@ -24,58 +38,15 @@ CREATE TABLE dbo.EventDates_python (
 );
 GO
 
-CREATE TABLE dbo.Hashtags_python (
-    HashtagId       INT            NOT NULL,
-    HashtagName       NVARCHAR(512)   NULL,
-    FirstSeen  INT    NULL,
-
-    PRIMARY KEY (HashtagId)
-);
-GO
-
-CREATE TABLE dbo.Media_python (
-    MediaId      INT             NOT NULL,
-    MediaFormat  NVARCHAR(10)    NULL,
-    MediaSize    FLOAT        NULL,
-
-    PRIMARY KEY (MediaId)
-);
-GO
-
-
 CREATE TABLE dbo.Truths_python (
     TruthId          BIGINT          NOT NULL,
     IsRetruth        BIT             NULL,
     IsReply          BIT             NULL,
-    LikeCount        INT             NULL,
-    RetruthCount     INT             NULL,
-    ReplyCount       INT             NULL,
     OriginalTruth    BIGINT          NULL,
     TruthRetruthed   BIGINT          NULL,
     Category         NVARCHAR(100)   NULL,
 
     PRIMARY KEY (TruthId)
-);
-GO
-
-
-CREATE TABLE dbo.TruthHashtag_python (
-    HashtagId  INT     NOT NULL,
-    TruthId    BIGINT  NOT NULL,
-
-    PRIMARY KEY (HashtagId, TruthId),
-    FOREIGN KEY (HashtagId) REFERENCES dbo.Hashtags_python(HashtagId),
-    FOREIGN KEY (TruthId) REFERENCES dbo.Truths_python(TruthId)
-);
-GO
-
-CREATE TABLE dbo.TruthMedia_python (
-    MediaId  INT     NOT NULL,
-    TruthId  BIGINT  NOT NULL,
-
-    PRIMARY KEY (MediaId, TruthId),
-    FOREIGN KEY (MediaId) REFERENCES dbo.Media_python(MediaId),
-    FOREIGN KEY (TruthId) REFERENCES dbo.Truths_python(TruthId)
 );
 GO
 
@@ -87,6 +58,8 @@ CREATE TABLE dbo.Events_python (
     DateId            INT         NOT NULL,
     EventDateTimeET   INT         NULL,
     EventType         VARCHAR(3)  NULL,
+    Hashtag           NVARCHAR(512) NULL,
+    MediaSizeMB       FLOAT       NULL,         
 
     PRIMARY KEY (EventId),
     FOREIGN KEY (UserId) REFERENCES dbo.Users_python(UserId),
@@ -119,58 +92,17 @@ CREATE TABLE dbo.EventDates_IS (
 );
 GO
 
-CREATE TABLE dbo.Hashtags_IS (
-    HashtagId       INT            NOT NULL,
-    HashtagName       NVARCHAR(512)   NULL,
-    FirstSeen  INT    NULL,
-
-    PRIMARY KEY (HashtagId)
-);
-GO
-
-CREATE TABLE dbo.Media_IS (
-    MediaId      INT             NOT NULL,
-    MediaFormat  NVARCHAR(10)    NULL,
-    MediaSize    FLOAT        NULL,
-
-    PRIMARY KEY (MediaId)
-);
-GO
-
-
 CREATE TABLE dbo.Truths_IS (
     TruthId          BIGINT          NOT NULL,
     IsRetruth        BIT             NULL,
     IsReply          BIT             NULL,
-    LikeCount        INT             NULL,
-    RetruthCount     INT             NULL,
-    ReplyCount       INT             NULL,
     OriginalTruth    BIGINT          NULL,
     TruthRetruthed   BIGINT          NULL,
     Category         NVARCHAR(100)   NULL,
+    Hashtag           NVARCHAR(512) NULL,
+    MediaSizeMB       FLOAT       NULL, 
 
     PRIMARY KEY (TruthId)
-);
-GO
-
-
-CREATE TABLE dbo.TruthHashtag_IS (
-    HashtagId  INT     NOT NULL,
-    TruthId    BIGINT  NOT NULL,
-
-    PRIMARY KEY (HashtagId, TruthId),
-    FOREIGN KEY (HashtagId) REFERENCES dbo.Hashtags_IS(HashtagId),
-    FOREIGN KEY (TruthId) REFERENCES dbo.Truths_IS(TruthId)
-);
-GO
-
-CREATE TABLE dbo.TruthMedia_IS (
-    MediaId  INT     NOT NULL,
-    TruthId  BIGINT  NOT NULL,
-
-    PRIMARY KEY (MediaId, TruthId),
-    FOREIGN KEY (MediaId) REFERENCES dbo.Media_IS(MediaId),
-    FOREIGN KEY (TruthId) REFERENCES dbo.Truths_IS(TruthId)
 );
 GO
 
@@ -182,6 +114,8 @@ CREATE TABLE dbo.Events_IS (
     DateId            INT         NOT NULL,
     EventDateTimeET   INT         NULL,
     EventType         VARCHAR(3)  NULL,
+    Hashtag           NVARCHAR(512) NULL,
+    MediaSizeMB       FLOAT       NULL,         
 
     PRIMARY KEY (EventId),
     FOREIGN KEY (UserId) REFERENCES dbo.Users_IS(UserId),
@@ -189,13 +123,4 @@ CREATE TABLE dbo.Events_IS (
     FOREIGN KEY (TruthId) REFERENCES dbo.Truths_IS(TruthId),
     FOREIGN KEY (DateId) REFERENCES dbo.EventDates_IS(DateId)
 );
-GO
-
-/* Dummy User */
-
-INSERT INTO dbo.Users_python (UserId, Username, FollowerCount)
-VALUES (-1, NULL, NULL);
-
-INSERT INTO dbo.Users_IS (UserId, Username, FollowerCount)
-VALUES (-1, NULL, NULL);
 GO
