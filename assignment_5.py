@@ -13,7 +13,7 @@ conn = pyodbc.connect(
 cursor = conn.cursor()
 cursor.fast_executemany = True
 
-BASE_DIR = Path.home() / "Documents" / "GitHub" / "Lab_DS" / "punto_4_corretto"
+BASE_DIR = Path.home() / "Documents" / "GitHub" / "Lab_DS" / "punto_4"
 
 
 def to_int(val):
@@ -50,13 +50,9 @@ def read_csv(filename, converters):
 
 # DELETE EXISTING ROWS
 tables_to_clear = [
-    "dbo.TruthMedia_python",
-    "dbo.TruthHashtag_python",
     "dbo.Events_python",
     "dbo.Truths_python",
-    "dbo.Hashtags_python",
     "dbo.Users_python",
-    "dbo.Media_python",
     "dbo.EventDates_python",
 ]
 
@@ -139,7 +135,7 @@ cursor.setinputsizes([
 cursor.executemany(
     "INSERT INTO dbo.Events_python "
     "(EventId, EventType, TruthId, UserId, DateId, EventDateTimeET, AuthorId, Hashtag, MediaSizeMB) "
-    "VALUES (?, ?, ?, ?, ?, ?, ?)",
+    "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
     rows,
 )
 

@@ -7,12 +7,12 @@
   DTS:CreatorName="UTENTE-Q3NL7IKE\LDS"
   DTS:DTSID="{E4AD7F7E-A98C-4C8F-BC1C-89F5B8D3BFDA}"
   DTS:ExecutableType="Microsoft.Package"
-  DTS:LastModifiedProductVersion="16.0.5270.0"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
   DTS:LocaleID="1033"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="5"
-  DTS:VersionGUID="{8A033E6E-35B1-4FDE-9612-75097CA40C44}">
+  DTS:VersionBuild="7"
+  DTS:VersionGUID="{9BA44919-3807-4E99-8004-4F0EB111BABB}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -25,11 +25,11 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Provider=SQLNCLI11.1;Persist Security Info=True;Application Name=SSIS-Package-{DFF15C2C-6E28-43B1-A977-59115673B2F4}131.114.50.57.Group_ID_14;Auto Translate=False;">
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{DFF15C2C-6E28-43B1-A977-59115673B2F4}131.114.50.57.Group_ID_14;">
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFFZgJGxirUy0hQP3pMtQZAAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADxQVjUrEivogqnHx5mZLoMv9C+sl3T2EjOUReYVFhLBgAAAAAOgAAAAAIAACAAAAAL3rqZOMuCoiFrSx+KpQI0VQiHc1B0scY+uX5A2SQ06yAAAABvouuC0UcBFkPTd0c6a4h+XHDPhCVWF/fju4c1z/lpZkAAAACBVcC8oo8rtwre5iGBhv/rYlkk3SEmmnaFQKo2QD11FFUL3eXE8+xsMViS+d2i5AJLVd5ETAUl5XArtc7v32yE</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABSahjqlwPjFLqygABQJela6LffE3sVbnp0+JzOSoaPDQAAAAAOgAAAAAIAACAAAABalGRrgO0CoIS7WoyEg3ZnMUeEkx12ekaEw+GH2P4ccCAAAADbOknhQvgiU73S2EHvALsI9oYtPL+KP2ZZmPBOGNV6ikAAAACqhhslyJ3piYMJd6kzA9yuRq5z0j50UEBR0+plUM5X54tueTUoR3Y0kyMbjGgHkG7SgNCmCxHguR2YVdxlfclG</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -42,11 +42,11 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=ProjectAdditionalData2627;Provider=SQLNCLI11.1;Persist Security Info=True;Application Name=SSIS-Package-{CF971F40-A086-409F-AD3B-6BEEE8AB6C65}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;Auto Translate=False;">
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{CF971F40-A086-409F-AD3B-6BEEE8AB6C65}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;">
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFFZgJGxirUy0hQP3pMtQZAAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACZaHqaJypS0A/V52IzRvNYh65j+BJ3unSdXZNYuzuJAwAAAAAOgAAAAAIAACAAAABFWa2dAC1Dz8Yr9tvgSclZf4k8HJdE+QRSQqhVPfNC7CAAAABDNrO7iF3kT1H9PsDpjznyQQOwNeAf+ZxFAyVqwc7PtUAAAADtjmo3WS/qRuFwZMj3c1q5BqOkHwrascFkB7yMM1BjRIIjhJHBroLrljgoB3sgX/EFY/gn4rzB/N1KQhVRkDEc</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADjK25s7PS3q4ld38Ao9wov3j3AXrRj8RQ5NsFdmYhJTAAAAAAOgAAAAAIAACAAAAAdKwEvlZIHhEFtPoBbgyug03zfJFkeLra4J+lpSKQMPiAAAABjHxpvxeXxJ60o9ZU40AnLCP2Z588eonRTzo4E81KMo0AAAADnN7El7llIf40tpNyCSqPJLbqIWzYlE6VT+rQgdnTP4ldfF8NKLHpVv9k9Ba9hh4mWw2vAFDFzUmAErbq+En9W</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -64,7 +64,7 @@
           DTS:RowDelimiter=""
           DTS:TextQualifier="_x003C_none_x003E_"
           DTS:CodePage="1252"
-          DTS:ConnectionString="C:\Users\LDS\Desktop\truths.csv">
+          DTS:ConnectionString="C:\Users\Riccardo\Documents\GitHub\Lab_DS\punto_4\truths.csv">
           <DTS:FlatFileColumns>
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -73,7 +73,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="truth_id"
-              DTS:DTSID="{EE7EC57D-4C63-4597-B50E-BF855A0FDF0E}"
+              DTS:DTSID="{F0D7B563-F0EE-4480-8175-66780BDB80BD}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -82,7 +82,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="is_retruth"
-              DTS:DTSID="{7C4A0C8E-3DEE-461B-8E63-E57DE4E2E40C}"
+              DTS:DTSID="{9673CA53-C846-4636-B731-6DC2BF4892B8}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -91,7 +91,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="is_reply"
-              DTS:DTSID="{241A7795-4290-418E-A00C-DF84E99EE5B0}"
+              DTS:DTSID="{E754BBD3-5F46-4899-84D5-991404EFE025}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -100,7 +100,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="user_id"
-              DTS:DTSID="{CEC2F20C-682D-4C36-809C-09C57F2C8CD8}"
+              DTS:DTSID="{208F7068-169A-40FD-BEC1-AA2F2671A102}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -109,7 +109,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="truth_retruthed"
-              DTS:DTSID="{ACB31220-3119-4843-8EAE-0F55F422D789}"
+              DTS:DTSID="{9E471573-CB8C-48EA-A52B-E24A87879FFA}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -118,7 +118,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="Hashtag"
-              DTS:DTSID="{6B1390DB-D88A-4DD7-96C5-858590AE47D7}"
+              DTS:DTSID="{A3F78C2D-5E5E-4211-92BC-2F558280E3A0}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -127,7 +127,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="MediaSizeMB"
-              DTS:DTSID="{36DB7293-95C8-4252-9C12-C2A245324A7B}"
+              DTS:DTSID="{C5234988-E92C-4E61-AAC4-BEF2E2F450E1}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -136,7 +136,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="OriginalTruthId"
-              DTS:DTSID="{54349D04-9C42-4C04-8439-E5A50DA5EA4F}"
+              DTS:DTSID="{3248A93F-03CB-4C0A-9B98-21E816EAF8C2}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -145,7 +145,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="cluster_name"
-              DTS:DTSID="{3D556D90-E15C-4628-8018-2837526BADA6}"
+              DTS:DTSID="{8EA0045A-3EF4-4225-87E7-7ABC0D06A42A}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -165,7 +165,7 @@
           DTS:RowDelimiter=""
           DTS:TextQualifier="_x003C_none_x003E_"
           DTS:CodePage="1252"
-          DTS:ConnectionString="Y:\punto_4\users.csv">
+          DTS:ConnectionString="C:\Users\Riccardo\Documents\GitHub\Lab_DS\punto_4\users.csv">
           <DTS:FlatFileColumns>
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -174,7 +174,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="id_user"
-              DTS:DTSID="{05253F1E-54F5-4397-9374-4018F507D994}"
+              DTS:DTSID="{E2AB5D32-0B6C-4B05-9124-13A96155C8B1}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -183,7 +183,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="username"
-              DTS:DTSID="{EB2BE5A5-780B-4158-A2DB-C9F69A927F6C}"
+              DTS:DTSID="{BAEE98E3-D4E3-48D3-83C2-D54C80024CA2}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -192,7 +192,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="follower_count"
-              DTS:DTSID="{85CA3BE8-147C-4F35-9FBE-79DC6A027096}"
+              DTS:DTSID="{B6FF83AB-098D-4B9B-9BC7-3112BA93FC91}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -890,7 +890,7 @@
                   dataType="System.String"
                   description="The SQL command to be executed."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -1089,7 +1089,7 @@
                   dataType="System.String"
                   description="The SQL command to be executed."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -1231,19 +1231,19 @@
     </DTS:Executable>
   </DTS:Executables>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
-<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
-<!--If you manually edit this section and make a mistake, you can delete it. -->
-<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<!--Questa sezione CDATA contiene le informazioni sul layout del pacchetto e include informazioni quali coordinate (x,y), larghezza e altezza.-->
+<!--Se si modifica manualmente la sezione e si commette un errore, è possibile eliminarla. -->
+<!--Sarà comunque possibile caricare manualmente il pacchetto, ma le informazioni precedenti sul layout verranno perse e gli elementi verranno nuovamente disposti nell'area di progettazione all'interno dell'apposita finestra.-->
 <Objects
   Version="8">
-  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <!--Ogni nodo seguente conterrà proprietà che non influiscono sul comportamento di runtime.-->
   <Package
     design-time-name="Package">
     <LayoutInfo>
       <GraphLayout
         Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
         <NodeLayout
-          Size="151.111111111112,41.7777777777778"
+          Size="151,42"
           Id="Package\Data Flow Task"
           TopLeft="205.416658504142,108.48276218818" />
       </GraphLayout>
@@ -1255,21 +1255,51 @@
       <GraphLayout
         Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="150.666666666667,41.7777777777778"
+          Size="165,42"
+          Id="Package\Data Flow Task\Data Conversion 1"
+          TopLeft="370.833318597741,181.800772262102" />
+        <NodeLayout
+          Size="151,42"
           Id="Package\Data Flow Task\Flat File Source"
           TopLeft="182.916659398212,97.7241411447242" />
         <NodeLayout
-          Size="159.555555555556,41.7777777777778"
-          Id="Package\Data Flow Task\Flat File Source 1"
-          TopLeft="376.666651699279,99.0689687751563" />
-        <NodeLayout
-          Size="170.666666666667,41.7777777777778"
+          Size="171,42"
           Id="Package\Data Flow Task\OLE DB Destination"
           TopLeft="175.749994022979,270.582383704794" />
         <NodeLayout
-          Size="156,41.7777777777778"
+          Size="180,42"
+          Id="Package\Data Flow Task\OLE DB Destination 1"
+          TopLeft="367.592577985776,269.463610393964" />
+        <NodeLayout
+          Size="160,42"
+          Id="Package\Data Flow Task\Flat File Source 1"
+          TopLeft="376.666651699279,99.0689687751563" />
+        <NodeLayout
+          Size="156,42"
           Id="Package\Data Flow Task\Data Conversion"
           TopLeft="181.481474270056,182.796940877236" />
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Flat File Source Output1]"
+          TopLeft="454.861096259621,140.846746552934">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,40.9540257091677"
+              Start="0,0"
+              End="0,33.4540257091677">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,33.4540257091677" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Flat File Source Output]"
           TopLeft="258.8657335008,139.501918922502">
@@ -1293,58 +1323,6 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Data Conversion Output]"
-          TopLeft="260.282400813184,224.574718655014">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,46.0076650497795"
-              Start="0,0"
-              End="0,38.5076650497795">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,38.5076650497795" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="164.888888888889,41.7777777777778"
-          Id="Package\Data Flow Task\Data Conversion 1"
-          TopLeft="370.833318597741,181.800772262102" />
-        <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Flat File Source Output1]"
-          TopLeft="454.861096259621,140.846746552934">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,40.9540257091677"
-              Start="0,0"
-              End="0,33.4540257091677">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,33.4540257091677" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="179.555555555556,41.7777777777778"
-          Id="Package\Data Flow Task\OLE DB Destination 1"
-          TopLeft="367.592577985776,269.463610393964" />
-        <EdgeLayout
           Id="Package\Data Flow Task.Paths[Data Conversion Output1]"
           TopLeft="455.32405940287,223.578550039879">
           <EdgeLayout.Curve>
@@ -1358,6 +1336,28 @@
                   Capacity="5">
                   <mssgle:LineSegment
                     End="0,38.3850603540849" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Data Conversion Output]"
+          TopLeft="260.282400813184,224.574718655014">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,46.0076650497795"
+              Start="0,0"
+              End="0,38.5076650497795">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,38.5076650497795" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
