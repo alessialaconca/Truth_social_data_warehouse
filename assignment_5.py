@@ -1,6 +1,8 @@
 import csv
 import pyodbc
 from pathlib import Path
+from datetime import datetime, time
+
 
 conn = pyodbc.connect(
     "DRIVER={ODBC Driver 18 for SQL Server};"
@@ -36,6 +38,9 @@ def to_bool(val):
 
 def to_time_int(val):
     return None if val == "" else int(val.replace(":", ""))
+
+def to_sql_time(val):
+    return None if val == "" else datetime.strptime(val, "%H:%M:%S").time()
 
 
 def read_csv(filename, converters):
@@ -118,7 +123,7 @@ cursor.executemany(
 # Events
 rows = read_csv(
     BASE_DIR / "events.csv",
-    [to_int, to_str, to_int, to_int, to_int, to_time_int, to_int, to_str, to_float],
+    [to_int, to_str, to_int, to_int, to_int, to_sql_time, to_int, to_str, to_float],
 )
 cursor.setinputsizes([
     (pyodbc.SQL_INTEGER, 0, 0),
@@ -126,7 +131,7 @@ cursor.setinputsizes([
     (pyodbc.SQL_BIGINT, 0, 0),
     (pyodbc.SQL_INTEGER, 0, 0),
     (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_INTEGER, 0, 0),
+    (pyodbc.SQL_TIME, 0, 0),
     (pyodbc.SQL_INTEGER, 0, 0),
     (pyodbc.SQL_WVARCHAR, 512, 0),
     (pyodbc.SQL_FLOAT, 0, 0),
