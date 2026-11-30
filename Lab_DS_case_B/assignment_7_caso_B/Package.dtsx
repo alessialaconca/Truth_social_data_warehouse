@@ -11,8 +11,8 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="40"
-  DTS:VersionGUID="{2A2A9702-4024-442B-9173-693DB6167C95}">
+  DTS:VersionBuild="44"
+  DTS:VersionGUID="{0B077430-8351-4113-BC73-E2269C0E122A}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -29,7 +29,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABx5+xgwniEBM5z08JvyCXBnE0AJEmZ18ofXbZEz8LLIAAAAAAOgAAAAAIAACAAAAAygqF9K4J7s86A9URMXyQZq+bT0uwGs3DVsPAuPThZjCAAAABZYzd36K8SOHQVLITf9PsUVrgVz4IDg0OHOfnNoiYtMUAAAAA0lFQGK9UaJQ8Bz9RQ5x3AqSThCuX65hvMFhf0WbCyEKuIEBhHdQOWqj2v6yf2gba9Y25irolRHldAI7KdVStj</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAzPSYoSDvcZTin011soZ1cm4ejdQUYHTgTHMx1Sd8VmwAAAAAOgAAAAAIAACAAAAD2lHZotEX7Nj54qq3KYUEH0hL+ZhQ+XiZVnkW+4hVy6yAAAAAnDXUYUc2Tgy8inS+1jDUi37XokPR2qbHAX8MKKzctiEAAAAAMx7sZhXB8wZPasDqdv1a72AbgkI49wyjROStqs4MQFQiMpjnUcVoy/5Bz2Dw4644vKWJ8nqr3CpvhZHXJumus</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -46,7 +46,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAxPskMi1tTV/CPuX4ntoMLX4xAu4Ce+QocYmns6NpIigAAAAAOgAAAAAIAACAAAABTcH85zvtJbJ/1OD+t58SU9gtriRpQuK5s4nH2GSlj8iAAAABxHexLwtSrsse+Srz/XS0oZj6dhdqnSHbthwjArKLnD0AAAACF/N8Nq4aeJiDGlYTveEP2001cYpJMCCPSjja0W7FOZRVcTZGKtO3+1DKgR33jbeBHeAns6yrfNsCUzVzkcbqg</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABqjYInOCAyaLNM6CR4kC66fp3B9LiHgkVUC5na3NKbTwAAAAAOgAAAAAIAACAAAAAtQGY4XoPBO4qlKnniBxLUsR7+awr62iZJQsmP+77HNCAAAADEY12bjB8BOPYGRRQ0lVMfI4V8DQNAXHLMjgoGtLVNaEAAAABUaXDkiyWGttT1RlFAYNwy7TmKwBmGpSupjLr7D+V6m4818HS9a9ABchskQmk+Ht5+7hZDlg0fLu72fiBgVy+A</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -63,7 +63,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAA+qwXFezoz2MB12/nZnXDStQJGcB7vsvcZvVMublWCIgAAAAAOgAAAAAIAACAAAABUHd88oR85NFMOXLfZppozkgFOOqTmN4wXje6/amBaMiAAAABAOHrdxUMlK4IzBLZEuZOZXwEUHjhW4kAmy0YewCUWPEAAAACokPjWrmCZdmoG9XnHaKANeZyYagoqng/YE6XmwpYWaI8fFw1leM1UQVJtx3s2ZmLtJbYDnKyao1tLGABa4J5E</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACy01Fr0rXkh/a3+QEqZBQVv5AXsDtEqKFQ9iF1aKNz/wAAAAAOgAAAAAIAACAAAAB9HywBDCRcpjKef5D5TAvbMXUlBZtOZf3a0MSV5jmlhiAAAACw5BFsZOn74dnSVb6qYV4SOgmJaVr/9LZed8twl1IhWkAAAADnf92u8x1QqI5eCUqQiN49HaiiQ7xkHQbX1JdEYAgZbiuyNl+nTTibWZECIQoQdGlzxs/XgM3hdNN3fy21LVvo</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -158,7 +158,7 @@
         <DTS:ConnectionManager
           DTS:Format="Delimited"
           DTS:LocaleID="1033"
-          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:HeaderRowDelimiter="_x000A_"
           DTS:ColumnNamesInFirstDataRow="True"
           DTS:RowDelimiter=""
           DTS:TextQualifier="_x003C_none_x003E_"
@@ -172,7 +172,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="truth_id"
-              DTS:DTSID="{F0D7B563-F0EE-4480-8175-66780BDB80BD}"
+              DTS:DTSID="{01F51E3B-3085-40AB-B9A8-4D62542C3839}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -181,7 +181,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="is_retruth"
-              DTS:DTSID="{9673CA53-C846-4636-B731-6DC2BF4892B8}"
+              DTS:DTSID="{81600CA0-6911-4BEF-B12E-079D21CEE461}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -190,7 +190,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="is_reply"
-              DTS:DTSID="{E754BBD3-5F46-4899-84D5-991404EFE025}"
+              DTS:DTSID="{57F21177-4885-4933-A2CC-D5035B747B6A}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -199,7 +199,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="user_id"
-              DTS:DTSID="{208F7068-169A-40FD-BEC1-AA2F2671A102}"
+              DTS:DTSID="{EA937386-5ABE-42FE-B796-E623B411672B}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -208,7 +208,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="truth_retruthed"
-              DTS:DTSID="{9E471573-CB8C-48EA-A52B-E24A87879FFA}"
+              DTS:DTSID="{8EA503FB-9B00-44F9-8C44-49036FA39216}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -217,7 +217,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="Hashtag"
-              DTS:DTSID="{A3F78C2D-5E5E-4211-92BC-2F558280E3A0}"
+              DTS:DTSID="{C9C9AE15-3D3A-4FB5-BC83-4E9012142096}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -226,7 +226,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="MediaSizeMB"
-              DTS:DTSID="{C5234988-E92C-4E61-AAC4-BEF2E2F450E1}"
+              DTS:DTSID="{413FD631-34F9-41F0-A48C-BCD44F0597EC}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -235,16 +235,16 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="OriginalTruthId"
-              DTS:DTSID="{3248A93F-03CB-4C0A-9B98-21E816EAF8C2}"
+              DTS:DTSID="{79004175-B4DE-4886-9112-492806C71C35}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x000D__x000A_"
-              DTS:MaximumWidth="50"
+              DTS:ColumnDelimiter="_x000A_"
+              DTS:MaximumWidth="100"
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="cluster_name"
-              DTS:DTSID="{8EA0045A-3EF4-4225-87E7-7ABC0D06A42A}"
+              DTS:DTSID="{B3B5DC1C-6803-4957-87B0-6D78AEA50D46}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -1077,7 +1077,7 @@
                       refId="Package\Attività Flusso di dati\Colonna derivata 2.Outputs[Output colonna derivata].Columns[DateId]"
                       dataType="i4"
                       errorOrTruncationOperation="Calcolo"
-                      errorRowDisposition="FailComponent"
+                      errorRowDisposition="IgnoreFailure"
                       lineageId="Package\Attività Flusso di dati\Colonna derivata 2.Outputs[Output colonna derivata].Columns[DateId]"
                       name="DateId"
                       truncationRowDisposition="FailComponent">
@@ -1099,10 +1099,10 @@
                       refId="Package\Attività Flusso di dati\Colonna derivata 2.Outputs[Output colonna derivata].Columns[EventDateTimeET]"
                       dataType="dbTime2"
                       errorOrTruncationOperation="Calcolo"
-                      errorRowDisposition="FailComponent"
+                      errorRowDisposition="IgnoreFailure"
                       lineageId="Package\Attività Flusso di dati\Colonna derivata 2.Outputs[Output colonna derivata].Columns[EventDateTimeET]"
                       name="EventDateTimeET"
-                      truncationRowDisposition="FailComponent">
+                      truncationRowDisposition="IgnoreFailure">
                       <properties>
                         <property
                           containsID="true"
@@ -1801,7 +1801,7 @@
                   dataType="System.String"
                   description="Comando SQL da eseguire."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
@@ -1870,7 +1870,9 @@
                       lineageId="Package\Attività Flusso di dati\Colonna derivata 2.Outputs[Output colonna derivata].Columns[DateId]" />
                     <inputColumn
                       refId="Package\Attività Flusso di dati\Destinazione OLE DB.Inputs[Input destinazione OLE DB].Columns[EventDateTimeET]"
-                      cachedDataType="dbTime2"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
                       cachedName="EventDateTimeET"
                       externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione OLE DB.Inputs[Input destinazione OLE DB].ExternalColumns[EventDateTimeET]"
                       lineageId="Package\Attività Flusso di dati\Colonna derivata 2.Outputs[Output colonna derivata].Columns[EventDateTimeET]" />
@@ -2000,7 +2002,7 @@
                   dataType="System.String"
                   description="Comando SQL da eseguire."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
@@ -2203,7 +2205,7 @@
                   dataType="System.String"
                   description="Comando SQL da eseguire."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT *
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">SELECT *
 FROM [ProjectAdditionalData2627].[dbo].[events];</property>
                 <property
                   dataType="System.String"
@@ -2374,13 +2376,13 @@ FROM [ProjectAdditionalData2627].[dbo].[events];</property>
                   description="Specifica l'istruzione SQL che genera la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                 <property
                   dataType="System.String"
                   description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommandParam"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from () [refTable]
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select * from () [refTable]
 where [refTable].[user_id] = ? and [refTable].[EventType] = ? and [refTable].[TruthIdCorretto] = ?</property>
                 <property
                   dataType="System.Int32"
@@ -2566,13 +2568,13 @@ where [refTable].[user_id] = ? and [refTable].[EventType] = ? and [refTable].[Tr
                   description="Specifica l'istruzione SQL che genera la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]</property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]</property>
                 <property
                   dataType="System.String"
                   description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommandParam"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]) [refTable]
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select * from (select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]) [refTable]
 where [refTable].[truth_id] = ?</property>
                 <property
                   dataType="System.Int32"
@@ -3530,44 +3532,44 @@ where [refTable].[truth_id] = ?</property>
               startId="Package\Attività Flusso di dati\Aggregazione.Outputs[Output aggregazione 1]" />
             <path
               refId="Package\Attività Flusso di dati.Paths[Output colonna derivata7]"
-              endId="Package\Attività Flusso di dati\Destinazione OLE DB 1.Inputs[Input destinazione OLE DB]"
+              endId="Package\Attività Flusso di dati\Colonna derivata Ora Legale.Inputs[Input colonna derivata]"
               name="Output colonna derivata"
-              startId="Package\Attività Flusso di dati\Colonna derivata 3.Outputs[Output colonna derivata]" />
+              startId="Package\Attività Flusso di dati\Colonna derivata truth_id.Outputs[Output colonna derivata]" />
             <path
               refId="Package\Attività Flusso di dati.Paths[Output colonna derivata6]"
-              endId="Package\Attività Flusso di dati\Ricerca.Inputs[Input ricerca]"
-              name="Output colonna derivata"
-              startId="Package\Attività Flusso di dati\Colonna derivata Data Evento.Outputs[Output colonna derivata]" />
-            <path
-              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata4]"
-              endId="Package\Attività Flusso di dati\Colonna derivata Data Evento.Inputs[Input colonna derivata]"
-              name="Output colonna derivata"
-              startId="Package\Attività Flusso di dati\Colonna derivata Orario ET.Outputs[Output colonna derivata]" />
-            <path
-              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata5]"
-              endId="Package\Attività Flusso di dati\Colonna derivata Orario ET.Inputs[Input colonna derivata]"
-              name="Output colonna derivata"
-              startId="Package\Attività Flusso di dati\Colonna derivata Ora Legale.Outputs[Output colonna derivata]" />
-            <path
-              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
-              endId="Package\Attività Flusso di dati\Unione input multipli.Inputs[Unione input multipli Input 1]"
-              name="Output colonna derivata"
-              startId="Package\Attività Flusso di dati\Colonna derivata.Outputs[Output colonna derivata]" />
-            <path
-              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
-              endId="Package\Attività Flusso di dati\Colonna derivata 2.Inputs[Input colonna derivata]"
-              name="Output colonna derivata"
-              startId="Package\Attività Flusso di dati\Colonna derivata 1.Outputs[Output colonna derivata]" />
-            <path
-              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata]"
               endId="Package\Attività Flusso di dati\Multicast.Inputs[Multicast Input 1]"
               name="Output colonna derivata"
               startId="Package\Attività Flusso di dati\Colonna derivata 2.Outputs[Output colonna derivata]" />
             <path
-              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
-              endId="Package\Attività Flusso di dati\Colonna derivata Ora Legale.Inputs[Input colonna derivata]"
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata4]"
+              endId="Package\Attività Flusso di dati\Unione input multipli.Inputs[Unione input multipli Input 1]"
               name="Output colonna derivata"
-              startId="Package\Attività Flusso di dati\Colonna derivata truth_id.Outputs[Output colonna derivata]" />
+              startId="Package\Attività Flusso di dati\Colonna derivata.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata5]"
+              endId="Package\Attività Flusso di dati\Colonna derivata 2.Inputs[Input colonna derivata]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Colonna derivata 1.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
+              endId="Package\Attività Flusso di dati\Colonna derivata Data Evento.Inputs[Input colonna derivata]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Colonna derivata Orario ET.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
+              endId="Package\Attività Flusso di dati\Ricerca.Inputs[Input ricerca]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Colonna derivata Data Evento.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata]"
+              endId="Package\Attività Flusso di dati\Destinazione OLE DB 1.Inputs[Input destinazione OLE DB]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Colonna derivata 3.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
+              endId="Package\Attività Flusso di dati\Colonna derivata Orario ET.Inputs[Input colonna derivata]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Colonna derivata Ora Legale.Outputs[Output colonna derivata]" />
             <path
               refId="Package\Attività Flusso di dati.Paths[Output conversione dati]"
               endId="Package\Attività Flusso di dati\Ricerca post.Inputs[Input ricerca]"
@@ -3611,6 +3613,7 @@ where [refTable].[truth_id] = ?</property>
       DTS:refId="Package\Data Flow Task"
       DTS:CreationName="Microsoft.Pipeline"
       DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
       DTS:DTSID="{AA3EB9EA-F44F-4FB6-A0F0-013AAAC6F492}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
@@ -3644,7 +3647,7 @@ where [refTable].[truth_id] = ?</property>
                       refId="Package\Data Flow Task\Data Conversion.Inputs[Data Conversion Input].Columns[cluster_name]"
                       cachedCodepage="1252"
                       cachedDataType="str"
-                      cachedLength="50"
+                      cachedLength="100"
                       cachedName="cluster_name"
                       lineageId="Package\Data Flow Task\Flat File Source.Outputs[Flat File Source Output].Columns[cluster_name]" />
                   </inputColumns>
@@ -4019,7 +4022,7 @@ where [refTable].[truth_id] = ?</property>
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="FailComponent"
                       externalMetadataColumnId="Package\Data Flow Task\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[cluster_name]"
-                      length="50"
+                      length="100"
                       lineageId="Package\Data Flow Task\Flat File Source.Outputs[Flat File Source Output].Columns[cluster_name]"
                       name="cluster_name"
                       truncationRowDisposition="FailComponent">
@@ -4089,7 +4092,7 @@ where [refTable].[truth_id] = ?</property>
                       refId="Package\Data Flow Task\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[cluster_name]"
                       codePage="1252"
                       dataType="str"
-                      length="50"
+                      length="100"
                       name="cluster_name" />
                   </externalMetadataColumns>
                 </output>
@@ -4296,7 +4299,7 @@ where [refTable].[truth_id] = ?</property>
                   dataType="System.String"
                   description="The SQL command to be executed."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -4309,7 +4312,7 @@ where [refTable].[truth_id] = ?</property>
                   dataType="System.Int32"
                   description="Specifies the mode used to access the database."
                   name="AccessMode"
-                  typeConverter="AccessMode">0</property>
+                  typeConverter="AccessMode">3</property>
                 <property
                   dataType="System.Boolean"
                   description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
@@ -4321,7 +4324,7 @@ where [refTable].[truth_id] = ?</property>
                 <property
                   dataType="System.String"
                   description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
-                  name="FastLoadOptions"></property>
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
                 <property
                   dataType="System.Int32"
                   description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
@@ -4495,7 +4498,7 @@ where [refTable].[truth_id] = ?</property>
                   dataType="System.String"
                   description="The SQL command to be executed."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -5051,7 +5054,7 @@ where [refTable].[truth_id] = ?</property>
                   dataType="System.String"
                   description="Comando SQL da eseguire."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT *
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">SELECT *
 FROM [ProjectAdditionalData2627].[dbo].[events];</property>
                 <property
                   dataType="System.String"
@@ -5222,13 +5225,13 @@ FROM [ProjectAdditionalData2627].[dbo].[events];</property>
                   description="Specifica l'istruzione SQL che genera la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]</property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]</property>
                 <property
                   dataType="System.String"
                   description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommandParam"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]) [refTable]
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select * from (select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]) [refTable]
 where [refTable].[truth_id] = ?</property>
                 <property
                   dataType="System.Int32"
@@ -5673,7 +5676,7 @@ where [refTable].[truth_id] = ?</property>
     design-time-name="Package\Appoggio">
     <LayoutInfo>
       <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="167,42"
           Id="Package\Appoggio\Origine file lookup"
@@ -5701,7 +5704,9 @@ where [refTable].[truth_id] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -5784,98 +5789,6 @@ where [refTable].[truth_id] = ?</property>
           Size="147,42"
           Id="Package\Attività Flusso di dati\Aggregazione"
           TopLeft="728,1409" />
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 1]"
-          TopLeft="800,1451">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,70"
-              Start="0,0"
-              End="0,62.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,62.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Multicast Output 1]"
-          TopLeft="617.333333333333,1361">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="17.6666666666666,355"
-              Start="0,0"
-              End="17.6666666666666,347.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,140.735152487962" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,140.735152487962"
-                    Point2="0,144.735152487962"
-                    Point3="4,144.735152487962" />
-                  <mssgle:LineSegment
-                    End="13.6666666666666,144.735152487962" />
-                  <mssgle:CubicBezierSegment
-                    Point1="13.6666666666666,144.735152487962"
-                    Point2="17.6666666666666,144.735152487962"
-                    Point3="17.6666666666666,148.735152487962" />
-                  <mssgle:LineSegment
-                    End="17.6666666666666,347.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Doppioni]"
-          TopLeft="573,799">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-423,144"
-              Start="0,0"
-              End="-423,136.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,54.2658959537572" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,54.2658959537572"
-                    Point2="0,58.2658959537572"
-                    Point3="-4,58.2658959537572" />
-                  <mssgle:LineSegment
-                    End="-419,58.2658959537572" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-419,58.2658959537572"
-                    Point2="-423,58.2658959537572"
-                    Point3="-423,62.2658959537572" />
-                  <mssgle:LineSegment
-                    End="-423,136.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-231.2488671875,63.2658959537572,39.497734375,11.3310546875"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Unione input multipli Output 1]"
           TopLeft="594,1049">
@@ -6086,118 +5999,6 @@ where [refTable].[truth_id] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Output colonna derivata7]"
-          TopLeft="798.5,1563">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="172,94"
-              Start="0,0"
-              End="172,86.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,43" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,43"
-                    Point2="0,47"
-                    Point3="4,47" />
-                  <mssgle:LineSegment
-                    End="168,47" />
-                  <mssgle:CubicBezierSegment
-                    Point1="168,47"
-                    Point2="172,47"
-                    Point3="172,51" />
-                  <mssgle:LineSegment
-                    End="172,86.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata6]"
-          TopLeft="137.5,664">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,33"
-              Start="0,0"
-              End="0,25.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,25.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata5]"
-          TopLeft="125.5,500">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,29"
-              Start="0,0"
-              End="0,21.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,21.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata4]"
-          TopLeft="122,571">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="12,51"
-              Start="0,0"
-              End="12,43.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,21.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,21.5"
-                    Point2="0,25.5"
-                    Point3="4,25.5" />
-                  <mssgle:LineSegment
-                    End="8,25.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="8,25.5"
-                    Point2="12,25.5"
-                    Point3="12,29.5" />
-                  <mssgle:LineSegment
-                    End="12,43.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
           TopLeft="126.5,402.5">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -6219,7 +6020,51 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata6]"
+          TopLeft="636,1220">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,99"
+              Start="0,0"
+              End="0,91.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,91.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata5]"
+          TopLeft="634.5,1143">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,35"
+              Start="0,0"
+              End="0,27.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,27.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata4]"
           TopLeft="231,964">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -6253,19 +6098,75 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
-          TopLeft="634.5,1143">
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
+          TopLeft="125.5,500">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,35"
+              EndConnector="0,29"
               Start="0,0"
-              End="0,27.5">
+              End="0,21.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,27.5" />
+                    End="0,21.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
+          TopLeft="122,571">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="12,51"
+              Start="0,0"
+              End="12,43.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.5"
+                    Point2="0,25.5"
+                    Point3="4,25.5" />
+                  <mssgle:LineSegment
+                    End="8,25.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="8,25.5"
+                    Point2="12,25.5"
+                    Point3="12,29.5" />
+                  <mssgle:LineSegment
+                    End="12,43.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
+          TopLeft="137.5,664">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,33"
+              Start="0,0"
+              End="0,25.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,25.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -6276,24 +6177,128 @@ where [refTable].[truth_id] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Output colonna derivata]"
-          TopLeft="636,1220">
+          TopLeft="798.5,1563">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,99"
+              EndConnector="172,94"
               Start="0,0"
-              End="0,91.5">
+              End="172,86.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,91.5" />
+                    End="0,43" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,43"
+                    Point2="0,47"
+                    Point3="4,47" />
+                  <mssgle:LineSegment
+                    End="168,47" />
+                  <mssgle:CubicBezierSegment
+                    Point1="168,47"
+                    Point2="172,47"
+                    Point3="172,51" />
+                  <mssgle:LineSegment
+                    End="172,86.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 1]"
+          TopLeft="800,1451">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,70"
+              Start="0,0"
+              End="0,62.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,62.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Multicast Output 1]"
+          TopLeft="617.333333333333,1361">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="17.6666666666666,355"
+              Start="0,0"
+              End="17.6666666666666,347.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,140.735152487962" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,140.735152487962"
+                    Point2="0,144.735152487962"
+                    Point3="4,144.735152487962" />
+                  <mssgle:LineSegment
+                    End="13.6666666666666,144.735152487962" />
+                  <mssgle:CubicBezierSegment
+                    Point1="13.6666666666666,144.735152487962"
+                    Point2="17.6666666666666,144.735152487962"
+                    Point3="17.6666666666666,148.735152487962" />
+                  <mssgle:LineSegment
+                    End="17.6666666666666,347.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Doppioni]"
+          TopLeft="573,799">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-423,144"
+              Start="0,0"
+              End="-423,136.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,54.2658959537572" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,54.2658959537572"
+                    Point2="0,58.2658959537572"
+                    Point3="-4,58.2658959537572" />
+                  <mssgle:LineSegment
+                    End="-419,58.2658959537572" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-419,58.2658959537572"
+                    Point2="-423,58.2658959537572"
+                    Point3="-423,62.2658959537572" />
+                  <mssgle:LineSegment
+                    End="-423,136.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-231.2488671875,63.2658959537572,39.497734375,11.3310546875"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -6354,78 +6359,180 @@ where [refTable].[truth_id] = ?</property>
     </Properties>
   </PipelineComponentMetadata>
   <TaskHost
+    design-time-name="Package\Data Flow Task">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="170,42"
+          Id="Package\Data Flow Task\Data Conversion 1"
+          TopLeft="251,107.5" />
+        <NodeLayout
+          Size="156,42"
+          Id="Package\Data Flow Task\Flat File Source"
+          TopLeft="16,5.5" />
+        <NodeLayout
+          Size="177,42"
+          Id="Package\Data Flow Task\OLE DB Destination"
+          TopLeft="5.50000000000006,209.5" />
+        <NodeLayout
+          Size="186,42"
+          Id="Package\Data Flow Task\OLE DB Destination 1"
+          TopLeft="243,209.5" />
+        <NodeLayout
+          Size="165,42"
+          Id="Package\Data Flow Task\Flat File Source 1"
+          TopLeft="253.5,5.5" />
+        <NodeLayout
+          Size="161,42"
+          Id="Package\Data Flow Task\Data Conversion"
+          TopLeft="13.5,107.5" />
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Flat File Source Output1]"
+          TopLeft="336,47.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,60"
+              Start="0,0"
+              End="0,52.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Flat File Source Output]"
+          TopLeft="94,47.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,60"
+              Start="0,0"
+              End="0,52.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Data Conversion Output1]"
+          TopLeft="336,149.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,60"
+              Start="0,0"
+              End="0,52.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Data Conversion Output]"
+          TopLeft="94,149.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,60"
+              Start="0,0"
+              End="0,52.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Data Flow Task\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Data Flow Task\OLE DB Destination 1">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
     design-time-name="Package\Primo Evento">
     <LayoutInfo>
       <GraphLayout
         Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="171,42"
-          Id="Package\Primo Evento\Conversione dati 1"
-          TopLeft="92,141" />
-        <NodeLayout
           Size="147,42"
           Id="Package\Primo Evento\Aggregazione"
           TopLeft="101,488" />
-        <NodeLayout
-          Size="140,42"
-          Id="Package\Primo Evento\Ricerca post"
-          TopLeft="110,235" />
-        <NodeLayout
-          Size="202,42"
-          Id="Package\Primo Evento\Colonna derivata truth_id"
-          TopLeft="73,345" />
         <NodeLayout
           Size="167,42"
           Id="Package\Primo Evento\Origine OLE DB 1"
           TopLeft="94,39" />
         <NodeLayout
+          Size="171,42"
+          Id="Package\Primo Evento\Conversione dati 1"
+          TopLeft="92,141" />
+        <NodeLayout
+          Size="140,42"
+          Id="Package\Primo Evento\Ricerca post"
+          TopLeft="110,235" />
+        <NodeLayout
           Size="188,42"
           Id="Package\Primo Evento\Trasformazione cache"
           TopLeft="85,605" />
-        <EdgeLayout
-          Id="Package\Primo Evento.Paths[Output colonna derivata]"
-          TopLeft="174.25,387">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,101"
-              Start="0,0"
-              End="0,93.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,93.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Primo Evento.Paths[Output aggregazione 1]"
-          TopLeft="176.75,530">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,75"
-              Start="0,0"
-              End="0,67.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,67.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
+        <NodeLayout
+          Size="202,42"
+          Id="Package\Primo Evento\Colonna derivata truth_id"
+          TopLeft="73,345" />
         <EdgeLayout
           Id="Package\Primo Evento.Paths[Output origine OLE DB]"
           TopLeft="177.5,81">
@@ -6486,6 +6593,50 @@ where [refTable].[truth_id] = ?</property>
                   Capacity="5">
                   <mssgle:LineSegment
                     End="0,44.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Primo Evento.Paths[Output colonna derivata]"
+          TopLeft="174.25,387">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,101"
+              Start="0,0"
+              End="0,93.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,93.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Primo Evento.Paths[Output aggregazione 1]"
+          TopLeft="176.75,530">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,75"
+              Start="0,0"
+              End="0,67.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,67.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
