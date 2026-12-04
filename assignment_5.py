@@ -131,7 +131,7 @@ cursor.setinputsizes([
     (pyodbc.SQL_BIGINT, 0, 0),
     (pyodbc.SQL_INTEGER, 0, 0),
     (pyodbc.SQL_INTEGER, 0, 0),
-    (pyodbc.SQL_TIME, 0, 0),
+    (pyodbc.SQL_TYPE_TIME, 0, 0),
     (pyodbc.SQL_INTEGER, 0, 0),
     (pyodbc.SQL_WVARCHAR, 512, 0),
     (pyodbc.SQL_FLOAT, 0, 0),

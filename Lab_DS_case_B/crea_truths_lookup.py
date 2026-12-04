@@ -12,13 +12,13 @@ Da lanciare dalla cartella principale del repo (Lab_DS).
 import pandas as pd
 
 # post conservati (file intermedio gia' creato dal notebook)
-tr = pd.read_csv("punto_1/truths_SSIS.csv",
-                 usecols=["truth_id", "user_id", "post_datetime_et", "Hashtag", "MediaSizeMB", "truth_url"])
+tr = pd.read_csv("C:/Users/Riccardo/Documents/GitHub/Lab_DS/punto_1/truths_SSIS.csv",
+                 usecols=["truth_id", "user_id", "post_datetime_et", "Hashtag", "MediaSizeMB", "truth_url", "is_retruth"])
 tr = tr.rename(columns={"user_id": "AuthorId", "post_datetime_et": "PostDateTimeET"})
 tr["TruthIdFinale"] = tr["truth_id"]
 
 # id originali (prima della rimozione dei duplicati)
-orig = pd.read_csv("ProjectData/truths.csv", usecols=["id", "external_id", "url"],
+orig = pd.read_csv("C:/Users/Riccardo/Documents/GitHub/Lab_DS/ProjectData/truths.csv", usecols=["id", "external_id", "url"],
                    dtype={"external_id": "string", "url": "string"}).drop_duplicates("id")
 rimossi = orig[~orig["id"].isin(tr["truth_id"])].copy()
 
@@ -34,13 +34,13 @@ doppioni = (rimossi[["id", "url"]]
             .rename(columns={"id": "truth_id"}))
 
 out = pd.concat([tr, doppioni], ignore_index=True)
-out = out[["truth_id", "TruthIdFinale", "AuthorId", "PostDateTimeET", "Hashtag", "MediaSizeMB"]]
+out = out[["truth_id", "TruthIdFinale", "AuthorId", "PostDateTimeET", "Hashtag", "MediaSizeMB", "is_retruth"]]
 out["Hashtag"] = out["Hashtag"].fillna("No hashtag")
 out["MediaSizeMB"] = out["MediaSizeMB"].fillna(0).round(1)
-out = out.astype({"truth_id": "int64", "TruthIdFinale": "int64", "AuthorId": "int64"})
+out = out.astype({"truth_id": "int64", "TruthIdFinale": "int64", "AuthorId": "int64", "is_retruth": "int64"})
 
 assert out["truth_id"].is_unique, "truth_id duplicati nel file di lookup"
-out.to_csv("punto_1/truths_lookup.csv", index=False, lineterminator="\r\n")
+out.to_csv("C:/Users/Riccardo/Documents/GitHub/Lab_DS/punto_1/truths_lookup.csv", index=False, lineterminator="\r\n")
 
 print("post conservati:", len(tr))
 print("doppioni tolti ricollegati:", len(doppioni), "su", len(rimossi))

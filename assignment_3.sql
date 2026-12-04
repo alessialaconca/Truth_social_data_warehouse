@@ -99,8 +99,6 @@ CREATE TABLE dbo.Truths_IS (
     OriginalTruth    BIGINT          NULL,
     TruthRetruthed   BIGINT          NULL,
     Category         NVARCHAR(100)   NULL,
-    Hashtag           NVARCHAR(512) NULL,
-    MediaSizeMB       FLOAT       NULL, 
 
     PRIMARY KEY (TruthId)
 );
