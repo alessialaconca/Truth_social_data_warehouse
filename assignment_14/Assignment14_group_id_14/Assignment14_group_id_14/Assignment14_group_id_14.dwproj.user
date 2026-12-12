@@ -7,22 +7,23 @@
           <ConfigurationSetting>
             <Id>1311145057</Id>
             <Name>1311145057</Name>
-            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAWAAAAMQAzADEAMQAxADQANQAwADUANwAAABBmAAAAAQAAIAAAAMIgDbAdT1mfBCFCX00nxl2DW0dc16L9yQCeLycsfkzcAAAAAA6AAAAAAgAAIAAAAPry8Jopnsit8glj6NHAGuznUo1MUQlDSQSV6nLj7vkvIAAAAASr38D0m5hl/5RFzLCUnxYDz6qQj8vDaGt5ejgrN0bqQAAAADr+6enbNE+jmFXcpbqeeHhtLyqoAGFfFhLtj9yjHgCsXdo9F6oeNk2MtlRILF6BsoRWeamjSINav2BXdhmU5gA=</Value>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAWAAAAMQAzADEAMQAxADQANQAwADUANwAAABBmAAAAAQAAIAAAANUs4PUX6oBee1IafXCCfYxelb0M7O/BHdxs639V2/hWAAAAAA6AAAAAAgAAIAAAADrMJaJ55yiqrgmhqqq6xmDJkK2exVHRkiK9T+UdyEhrIAAAANX8X2szrYg5y7q8kpXTjCj2zzZZlEJJMxnNwNWwYoPiQAAAAKfW+UiGS59zBmAQUw+hCyoDBYzXop8EDJDieJKDTMk9GjfmHpg5cHlmpuJmpysfY+ecJ4UFwwEiZQcJ0zyM2ek=</Value>
           </ConfigurationSetting>
         </UserIDs>
         <UserPasswords>
           <ConfigurationSetting>
             <Id>1311145057</Id>
             <Name>1311145057</Name>
-            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAWAAAAMQAzADEAMQAxADQANQAwADUANwAAABBmAAAAAQAAIAAAANUdV2SEZAwzYQZiLuEamW1J5sA66BaZJMXLt6jynuR/AAAAAA6AAAAAAgAAIAAAAK91mJ1dbj0jr5KKEZkwSTLi1Jk3McTAy/2YZO7KFAaKIAAAAM5MuH73SZHWTGuLBAbeyon3X2f2GES6s5zaRzLdm0hfQAAAAF3EhmiyXQTmiMN7mz1Not9x5+12mIvgvykwTUd2Tcf7T6NZnpYk8bP1gShMygF2PCDuGi2Gz6disi3u99nIl4g=</Value>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAWAAAAMQAzADEAMQAxADQANQAwADUANwAAABBmAAAAAQAAIAAAADNcjY/Dat3jdOpDm54sLZHcuBKuke5gJ5bEWkfZhlEHAAAAAA6AAAAAAgAAIAAAAJ7D8KQSLnmMUjERSMToXuZZ0w5tiuRJbzxZQW5w4xbPIAAAANG+KlirDJXFY13awrDsIy5p5uFS5p0OigQYK0QUeCAlQAAAAEk5aS3ZtG0320A209XK6/Jx/H3FwRZnYiwtTQ9hBi7H+J2O15Zg8bLL62t1j8ostMseGalrHjhEdHaBQ3LjNKU=</Value>
           </ConfigurationSetting>
         </UserPasswords>
-        <TargetServer>localhost</TargetServer>
+        <TargetServer>http://131.114.50.57/olap/msmdpump.dll</TargetServer>
         <TargetDatabase>Assignment14_group_id_14</TargetDatabase>
         <StartObject>
           <ObjectId></ObjectId>
           <ObjectType>Current</ObjectType>
         </StartObject>
+        <ProcessingOption>Full</ProcessingOption>
       </Options>
     </Configuration>
   </Configurations>

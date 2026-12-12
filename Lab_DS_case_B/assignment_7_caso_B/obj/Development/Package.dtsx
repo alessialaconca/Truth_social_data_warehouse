@@ -11,8 +11,8 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="72"
-  DTS:VersionGUID="{F9C3CEF9-663F-4835-8947-38FDF78948DB}">
+  DTS:VersionBuild="75"
+  DTS:VersionGUID="{AD7CDDA6-1E3D-405E-8D66-E6A54A9FAD20}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -29,7 +29,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADlDHgXKyNkV8oR6sbgLyxKDCGedSp/kkJjP8oW8RBupAAAAAAOgAAAAAIAACAAAAAn69s5FYpyn7WM0XnU1pWjhjB/kaslnfn/UbAYJG68/iAAAACQDOCFMnGCvSGkIJdzMT7Ezr8l6aZdyK3hFPkJ/sFDNEAAAAArM7f22ZyWw9MOIo/fv5IBUb503h1NRN2xn6Q2Ktu5UYMsYQe4nXr4cGxYRKYUdBtfrly5LGX/oJBy+D9ID1kP</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACNgFdDkH7L/BP6A2F0lRK2wUzjFZ6T8fAIegcFWR533AAAAAAOgAAAAAIAACAAAACFVSt5DIMnBjikoCCwB+2Xcw479PY4Dy9Xu82Pz70zriAAAAD8iGp1wRL7hSNuz8hxs/CS5bf1Bg8E5kXzpbThh7AEP0AAAADE4uPw0MB7pir01Yi9rL4dfSAkoxd4yUpRHYQtk+nrge/Ny14H5VBO7oFI87i1liytbqt4oKnRobGXtriV+U6x</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -46,7 +46,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAA3wRp7h2XmqTLVycaTIDZG7guGzzy6bLHcyQHGjYTUXAAAAAAOgAAAAAIAACAAAAD+xE98x7DpjS1W2EaW4oYjAlrrZaBX2IG6ywTQJLr2SCAAAAAChT7JV0v0kUy5eblk4dJmwtd4ndLQ7WtozEquaGD2lEAAAACX9kmkWOLjvyBgD1jlvkY48I4MtF5mLnA17QBVjI8sqSqwbwnhfEW/D9Ud9P2c2Rf1al7QOhEUggZcIE7YseGV</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAkiiVAzaQ6t/HW8H3IrfZ0WTImki/NS2WmaJlxxdNa0AAAAAAOgAAAAAIAACAAAACMg4GJROBDSLsQBTI5Vvn1tuppErqqfLw1KUmoVGvPISAAAADeX1Juvsk8Q9mRDpSCAeprWyoMwbk+d/PHZYF1SNDIwUAAAAABu9quCgD2/0MzmiTGsMyBLUYmzBkYkmuy5ulMD+bbhO1ZyUioNjx69gz0frSeVcmluWkEAd0tSBsoo7sgXZ1R</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -63,7 +63,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADMaCZO1kkKHkmNA2zqpgm/LboHb851JHFhy5jZlLZ6iwAAAAAOgAAAAAIAACAAAAChQlFUN8NY2bljZHQejo15bQUO8Jw92XljF/qB7qyj2CAAAADQVjNz+7MzsOGMCLwOWptAPP0Ao1Ci41Lq9+RrPR91bEAAAABxeJFCi+sNpDzp6CDUlIKj72eEjs4f+wQvosYEhr7hA70Er45IIX5zCLe8JD8m9BJnL9pCtgGP/HQ8m5d8mDIB</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABfavMAZnndPRuS7WiMJ6Jo5+QoX1uyZSKShDpFnXgpYwAAAAAOgAAAAAIAACAAAABj+aRlPPdn/y9fjpzJ/R8lZoXRgrjibin63Z7+pbV/SSAAAAAiteQKrTovaTxHJLDuzJyQM63Eghlc9zWOogUjfcZvR0AAAAD/b8n0H30SgLgLQ6GNHyWpsMM1yWdOMrnIiWp32qGXMvdtJ3RE8wLPzj+MCnEAX3XWybdukdL75xUzdQrw5ykZ</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -81,24 +81,29 @@
               DTS:CodePage="1252"
               DTS:IndexPosition="1"
               DTS:ObjectName="EventType"
-              DTS:DTSID="{067B358E-00DD-4ED0-B1C1-F6C40462123B}"
+              DTS:DTSID="{8B110EBC-D850-40ED-84EF-8088EE0604F1}"
               DTS:CreationName="" />
             <DTS:CacheColumn
               DTS:DataType="3"
               DTS:IndexPosition="2"
               DTS:ObjectName="user_id"
-              DTS:DTSID="{0E8B8B8B-FA97-429D-90C1-20478901F5BE}"
+              DTS:DTSID="{CADF7707-47EC-4447-AE8B-13516CDFCBE9}"
               DTS:CreationName="" />
             <DTS:CacheColumn
               DTS:DataType="20"
               DTS:IndexPosition="3"
               DTS:ObjectName="TruthIdFinale"
-              DTS:DTSID="{E7DE2975-EF42-4118-BA07-3E1AA19A5DF7}"
+              DTS:DTSID="{E38E274B-947D-4CA0-A9BC-A927FA711444}"
               DTS:CreationName="" />
             <DTS:CacheColumn
               DTS:DataType="135"
               DTS:ObjectName="FirstTS"
-              DTS:DTSID="{9A4BA0FB-0514-4D42-A0EF-E2F8A9102118}"
+              DTS:DTSID="{F61F5887-25E8-4F04-9CFC-B2B4DC8A1738}"
+              DTS:CreationName="" />
+            <DTS:CacheColumn
+              DTS:DataType="3"
+              DTS:ObjectName="FirstEventID"
+              DTS:DTSID="{D61D8670-3867-471B-94FE-79D98ACD4B9F}"
               DTS:CreationName="" />
           </DTS:CacheColumns>
         </DTS:ConnectionManager>
@@ -905,13 +910,13 @@
                           containsID="true"
                           dataType="System.String"
                           description="Espressione colonna derivata"
-                          name="Expression">#{Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[timestamp]} != #{Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstTS]} ? (DT_I4)-1 : #{Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[user_id]}</property>
+                          name="Expression">#{Package\Attività Flusso di dati\Conversione dati.Outputs[Output conversione dati].Columns[EventType]} != "CR" &amp;&amp; #{Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[timestamp]} != #{Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstTS]} ? (DT_I4)-1 : #{Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[user_id]}</property>
                         <property
                           containsID="true"
                           dataType="System.String"
                           description="Espressione descrittiva colonna derivata"
                           expressionType="Notify"
-                          name="FriendlyExpression">timestamp != FirstTS ? (DT_I4)-1 : user_id</property>
+                          name="FriendlyExpression">EventType != "CR" &amp;&amp; timestamp != FirstTS ? (DT_I4)-1 : user_id</property>
                       </properties>
                     </inputColumn>
                     <inputColumn
@@ -924,6 +929,13 @@
                       cachedDataType="dbTimeStamp"
                       cachedName="FirstTS"
                       lineageId="Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstTS]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Colonna derivata.Inputs[Input colonna derivata].Columns[EventType]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="3"
+                      cachedName="EventType"
+                      lineageId="Package\Attività Flusso di dati\Conversione dati.Outputs[Output conversione dati].Columns[EventType]" />
                   </inputColumns>
                   <externalMetadataColumns />
                 </input>
@@ -2263,7 +2275,7 @@ where [refTable].[user_id] = ? and [refTable].[EventType] = ? and [refTable].[Tr
                 <property
                   dataType="System.String"
                   description="Indica se fare riferimento ai metadati in un formato XML."
-                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="EventType" dataType="DT_STR" length="3" precision="0" scale="0" codePage="1252"/&gt;&lt;referenceColumn name="user_id" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="TruthIdFinale" dataType="DT_I8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="FirstTS" dataType="DT_DBTIMESTAMP" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="EventType" dataType="DT_STR" length="3" precision="0" scale="0" codePage="1252"/&gt;&lt;referenceColumn name="user_id" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="TruthIdFinale" dataType="DT_I8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="FirstTS" dataType="DT_DBTIMESTAMP" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="FirstEventID" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
                 <property
                   containsID="true"
                   dataType="System.String"
@@ -2366,6 +2378,20 @@ where [refTable].[user_id] = ? and [refTable].[EventType] = ? and [refTable].[Tr
                           dataType="System.String"
                           description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
                           name="CopyFromReferenceColumn">FirstTS</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstEventID]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Copia colonna"
+                      lineageId="Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstEventID]"
+                      name="FirstEventID"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
+                          name="CopyFromReferenceColumn">FirstEventID</property>
                       </properties>
                     </outputColumn>
                   </outputColumns>
@@ -2646,11 +2672,6 @@ where [refTable].[truth_id] = ?</property>
                   name="Input suddivisione condizionale">
                   <inputColumns>
                     <inputColumn
-                      refId="Package\Attività Flusso di dati\Suddivisione condizionale.Inputs[Input suddivisione condizionale].Columns[timestamp]"
-                      cachedDataType="dbTimeStamp"
-                      cachedName="timestamp"
-                      lineageId="Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[timestamp]" />
-                    <inputColumn
                       refId="Package\Attività Flusso di dati\Suddivisione condizionale.Inputs[Input suddivisione condizionale].Columns[EventType]"
                       cachedCodepage="1252"
                       cachedDataType="str"
@@ -2658,10 +2679,20 @@ where [refTable].[truth_id] = ?</property>
                       cachedName="EventType"
                       lineageId="Package\Attività Flusso di dati\Conversione dati.Outputs[Output conversione dati].Columns[EventType]" />
                     <inputColumn
-                      refId="Package\Attività Flusso di dati\Suddivisione condizionale.Inputs[Input suddivisione condizionale].Columns[FirstTS]"
-                      cachedDataType="dbTimeStamp"
-                      cachedName="FirstTS"
-                      lineageId="Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstTS]" />
+                      refId="Package\Attività Flusso di dati\Suddivisione condizionale.Inputs[Input suddivisione condizionale].Columns[event_id]"
+                      cachedDataType="i4"
+                      cachedName="event_id"
+                      lineageId="Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[event_id]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Suddivisione condizionale.Inputs[Input suddivisione condizionale].Columns[FirstEventID]"
+                      cachedDataType="i4"
+                      cachedName="FirstEventID"
+                      lineageId="Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstEventID]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Suddivisione condizionale.Inputs[Input suddivisione condizionale].Columns[TruthIdFinale]"
+                      cachedDataType="i8"
+                      cachedName="TruthIdFinale"
+                      lineageId="Package\Attività Flusso di dati\Ricerca post.Outputs[Output corrispondenza ricerca].Columns[TruthIdFinale]" />
                   </inputColumns>
                   <externalMetadataColumns />
                 </input>
@@ -2681,13 +2712,13 @@ where [refTable].[truth_id] = ?</property>
                       containsID="true"
                       dataType="System.String"
                       description="Specifica l'espressione. Questa versione dell'espressione utilizza gli identificatori di derivazione anziché i nomi di colonna."
-                      name="Expression">#{Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[timestamp]} != #{Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstTS]} &amp;&amp; #{Package\Attività Flusso di dati\Conversione dati.Outputs[Output conversione dati].Columns[EventType]} == "CR"</property>
+                      name="Expression">(#{Package\Attività Flusso di dati\Conversione dati.Outputs[Output conversione dati].Columns[EventType]} == "CR" &amp;&amp; #{Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[event_id]} != #{Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstEventID]}) || #{Package\Attività Flusso di dati\Ricerca post.Outputs[Output corrispondenza ricerca].Columns[TruthIdFinale]} == 894768</property>
                     <property
                       containsID="true"
                       dataType="System.String"
                       description="Specifica la versione descrittiva dell'espressione. Questa versione dell'espressione utilizza i nomi di colonna."
                       expressionType="Notify"
-                      name="FriendlyExpression">timestamp != FirstTS &amp;&amp; EventType == "CR"</property>
+                      name="FriendlyExpression">(EventType == "CR" &amp;&amp; event_id != FirstEventID) || TruthIdFinale == 894768</property>
                     <property
                       dataType="System.Int32"
                       description="Specifica la posizione della condizione nell'elenco delle condizioni valutate dalla trasformazione. L'ordine di valutazione è crescente, dal valore più basso al più alto."
@@ -3915,6 +3946,11 @@ where [refTable].[truth_id] = ?</property>
                       cachedDataType="i8"
                       cachedName="TruthIdFinale"
                       lineageId="Package\Primo Evento\Ricerca post.Outputs[Output corrispondenza ricerca].Columns[TruthIdFinale]" />
+                    <inputColumn
+                      refId="Package\Primo Evento\Aggregazione.Inputs[Input aggregazione 1].Columns[event_id]"
+                      cachedDataType="i4"
+                      cachedName="event_id"
+                      lineageId="Package\Primo Evento\Origine OLE DB 1.Outputs[Output origine OLE DB].Columns[event_id]" />
                   </inputColumns>
                   <externalMetadataColumns />
                 </input>
@@ -4026,6 +4062,32 @@ where [refTable].[truth_id] = ?</property>
                           dataType="System.Int32"
                           description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
                           name="AggregationColumnId">#{Package\Primo Evento\Origine OLE DB 1.Outputs[Output origine OLE DB].Columns[timestamp]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">6</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Primo Evento\Aggregazione.Outputs[Output aggregazione 1].Columns[FirstEventID]"
+                      dataType="i4"
+                      lineageId="Package\Primo Evento\Aggregazione.Outputs[Output aggregazione 1].Columns[FirstEventID]"
+                      name="FirstEventID">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Primo Evento\Origine OLE DB 1.Outputs[Output origine OLE DB].Columns[event_id]}</property>
                         <property
                           dataType="System.Int32"
                           description="Specifica il tipo di aggregazione."
@@ -4594,6 +4656,18 @@ where [refTable].[truth_id] = ?</property>
                           name="CacheColumnName">FirstTS</property>
                       </properties>
                     </inputColumn>
+                    <inputColumn
+                      refId="Package\Primo Evento\Trasformazione cache.Inputs[Input cache].Columns[FirstEventID]"
+                      cachedDataType="i4"
+                      cachedName="FirstEventID"
+                      lineageId="Package\Primo Evento\Aggregazione.Outputs[Output aggregazione 1].Columns[FirstEventID]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Colonna della cache associata alla colonna di input."
+                          name="CacheColumnName">FirstEventID</property>
+                      </properties>
+                    </inputColumn>
                   </inputColumns>
                   <externalMetadataColumns />
                 </input>
@@ -4675,7 +4749,7 @@ where [refTable].[truth_id] = ?</property>
         <NodeLayout
           Size="126,42"
           Id="Package\Appoggio"
-          TopLeft="243.5,20.5" />
+          TopLeft="243.5,19.5" />
         <NodeLayout
           Size="180,42"
           Id="Package\Attività Flusso di dati"
@@ -4724,18 +4798,18 @@ where [refTable].[truth_id] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Vincolo 1]"
-          TopLeft="307,62.5">
+          TopLeft="307,61.5">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,134.5"
+              EndConnector="0,135.5"
               Start="0,0"
-              End="0,127">
+              End="0,128">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,127" />
+                    End="0,128" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -4829,13 +4903,13 @@ where [refTable].[truth_id] = ?</property>
           Id="Package\Attività Flusso di dati\Origine OLE DB"
           TopLeft="45,53.5" />
         <NodeLayout
-          Size="195,42"
-          Id="Package\Attività Flusso di dati\Destinazione OLE DB 1"
-          TopLeft="873,1657" />
-        <NodeLayout
           Size="215,42"
           Id="Package\Attività Flusso di dati\Suddivisione condizionale 1"
           TopLeft="16,380" />
+        <NodeLayout
+          Size="195,42"
+          Id="Package\Attività Flusso di dati\Destinazione OLE DB 1"
+          TopLeft="873,1657" />
         <NodeLayout
           Size="123,42"
           Id="Package\Attività Flusso di dati\Multicast"
@@ -4849,13 +4923,17 @@ where [refTable].[truth_id] = ?</property>
           Id="Package\Attività Flusso di dati\Conversione dati"
           TopLeft="43,156.5" />
         <NodeLayout
-          Size="206,42"
-          Id="Package\Attività Flusso di dati\Suddivisione condizionale"
-          TopLeft="44,812" />
+          Size="140,42"
+          Id="Package\Attività Flusso di dati\Ricerca post"
+          TopLeft="55,260.5" />
         <NodeLayout
           Size="116,42"
           Id="Package\Attività Flusso di dati\Ricerca"
           TopLeft="83,697" />
+        <NodeLayout
+          Size="198,42"
+          Id="Package\Attività Flusso di dati\Suddivisione condizionale"
+          TopLeft="44,812" />
         <NodeLayout
           Size="171,42"
           Id="Package\Attività Flusso di dati\Colonna derivata 3"
@@ -4863,15 +4941,11 @@ where [refTable].[truth_id] = ?</property>
         <NodeLayout
           Size="162,42"
           Id="Package\Attività Flusso di dati\Colonna derivata"
-          TopLeft="69,943" />
+          TopLeft="68,944" />
         <NodeLayout
           Size="213,42"
           Id="Package\Attività Flusso di dati\Colonna derivata Orario ET"
           TopLeft="15.5,529" />
-        <NodeLayout
-          Size="140,42"
-          Id="Package\Attività Flusso di dati\Ricerca post"
-          TopLeft="55,260.5" />
         <NodeLayout
           Size="171,42"
           Id="Package\Attività Flusso di dati\Colonna derivata 2"
@@ -4890,25 +4964,25 @@ where [refTable].[truth_id] = ?</property>
           TopLeft="728,1409" />
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Primo]"
-          TopLeft="148.5,854">
+          TopLeft="146,854">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,89"
+              EndConnector="0,90"
               Start="0,0"
-              End="0,81.5">
+              End="0,82.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,81.5" />
+                    End="0,82.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-13.10703125,36.0146484375,26.2140625,9.470703125"
+              BoundingBox="-13.10703125,36.5146484375,26.2140625,9.470703125"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5018,7 +5092,7 @@ where [refTable].[truth_id] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Output corrispondenza ricerca]"
-          TopLeft="144,739">
+          TopLeft="142,739">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -5064,30 +5138,30 @@ where [refTable].[truth_id] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Output colonna derivata5]"
-          TopLeft="150,985">
+          TopLeft="149,986">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="483.5,116"
+              EndConnector="484.5,115"
               Start="0,0"
-              End="483.5,108.5">
+              End="484.5,107.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,54" />
+                    End="0,53.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,54"
-                    Point2="0,58"
-                    Point3="4,58" />
+                    Point1="0,53.5"
+                    Point2="0,57.5"
+                    Point3="4,57.5" />
                   <mssgle:LineSegment
-                    End="479.5,58" />
+                    End="480.5,57.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="479.5,58"
-                    Point2="483.5,58"
-                    Point3="483.5,62" />
+                    Point1="480.5,57.5"
+                    Point2="484.5,57.5"
+                    Point3="484.5,61.5" />
                   <mssgle:LineSegment
-                    End="483.5,108.5" />
+                    End="484.5,107.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -5316,17 +5390,17 @@ where [refTable].[truth_id] = ?</property>
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\Attività Flusso di dati\Ricerca">
+    design-time-name="Package\Attività Flusso di dati\Ricerca post">
     <Properties>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
         <Value
-          type="q2:boolean">false</Value>
+          type="q2:string">false</Value>
       </Property>
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\Attività Flusso di dati\Ricerca post">
+    design-time-name="Package\Attività Flusso di dati\Ricerca">
     <Properties>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
@@ -5651,7 +5725,7 @@ where [refTable].[truth_id] = ?</property>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
         <Value
-          type="q2:boolean">false</Value>
+          type="q2:string">false</Value>
       </Property>
     </Properties>
   </PipelineComponentMetadata>

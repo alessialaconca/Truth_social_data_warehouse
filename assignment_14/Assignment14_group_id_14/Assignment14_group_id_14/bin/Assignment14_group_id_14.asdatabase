@@ -347,6 +347,32 @@
       <Annotations>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+          <Value>
+            <dds xmlns="">
+              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-4517" scrolltop="-9154" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="12197" y="13494" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                <font>
+                  <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+                </font>
+                <mouseicon>
+                  <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+                </mouseicon>
+              </diagram>
+              <layoutmanager>
+                <ddsxmlobj />
+              </layoutmanager>
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Truths_IS" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3122" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                <control>
+                  <ddsxmlobjectstreaminitwrapper binary="000e0000320c0000f40d0000" />
+                </control>
+                <layoutobject>
+                  <ddsxmlobj>
+                    <property name="LogicalObject" value="dbo_Truths_IS" vartype="8" />
+                  </ddsxmlobj>
+                </layoutobject>
+                <shape groupshapeid="0" groupnode="0" />
+              </ddscontrol>
+            </dds>
+          </Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
@@ -362,15 +388,15 @@
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
-          <Value>0</Value>
+          <Value>-4517</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
-          <Value>0</Value>
+          <Value>-9154</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
-          <Value>0</Value>
+          <Value>20</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
@@ -413,9 +439,69 @@
             <DataSize>100</DataSize>
             <Source xsi:type="ColumnBinding">
               <TableID>dbo_Truths_IS</TableID>
-              <ColumnID>Category</ColumnID>
+              <ColumnID>TruthId</ColumnID>
             </Source>
           </NameColumn>
+          <AttributeRelationships>
+            <AttributeRelationship>
+              <AttributeID>Category</AttributeID>
+              <Name>Category</Name>
+            </AttributeRelationship>
+            <AttributeRelationship>
+              <AttributeID>Is Reply</AttributeID>
+              <Name>Is Reply</Name>
+            </AttributeRelationship>
+            <AttributeRelationship>
+              <AttributeID>Is Retruth</AttributeID>
+              <Name>Is Retruth</Name>
+            </AttributeRelationship>
+          </AttributeRelationships>
+          <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+          <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+        </Attribute>
+        <Attribute>
+          <ID>Category</ID>
+          <Name>Category</Name>
+          <KeyColumns>
+            <KeyColumn>
+              <DataType>WChar</DataType>
+              <DataSize>100</DataSize>
+              <Source xsi:type="ColumnBinding">
+                <TableID>dbo_Truths_IS</TableID>
+                <ColumnID>Category</ColumnID>
+              </Source>
+            </KeyColumn>
+          </KeyColumns>
+          <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+          <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+        </Attribute>
+        <Attribute>
+          <ID>Is Reply</ID>
+          <Name>Is Reply</Name>
+          <KeyColumns>
+            <KeyColumn>
+              <DataType>Boolean</DataType>
+              <Source xsi:type="ColumnBinding">
+                <TableID>dbo_Truths_IS</TableID>
+                <ColumnID>IsReply</ColumnID>
+              </Source>
+            </KeyColumn>
+          </KeyColumns>
+          <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+          <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+        </Attribute>
+        <Attribute>
+          <ID>Is Retruth</ID>
+          <Name>Is Retruth</Name>
+          <KeyColumns>
+            <KeyColumn>
+              <DataType>Boolean</DataType>
+              <Source xsi:type="ColumnBinding">
+                <TableID>dbo_Truths_IS</TableID>
+                <ColumnID>IsRetruth</ColumnID>
+              </Source>
+            </KeyColumn>
+          </KeyColumns>
           <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
           <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
         </Attribute>
@@ -511,7 +597,7 @@
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
           <Value>
             <dds xmlns="">
-              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="11" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-10376" scrolltop="-2106" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="35586" y="16642" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="22" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-10376" scrolltop="-2106" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="35586" y="16960" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                 <font>
                   <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
                 </font>
@@ -522,7 +608,7 @@
               <layoutmanager>
                 <ddsxmlobj />
               </layoutmanager>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="EventTypes" left="11365" top="7744" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="1455" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="EventTypes" left="11365" top="7744" logicalid="11" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="1455" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000af050000" />
                 </control>
@@ -533,7 +619,7 @@
                 </layoutobject>
                 <shape groupshapeid="0" groupnode="0" />
               </ddscontrol>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="EventDates_IS" left="5692" top="13372" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="EventDates_IS" left="5692" top="13372" logicalid="12" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000f40d0000" />
                 </control>
@@ -544,7 +630,7 @@
                 </layoutobject>
                 <shape groupshapeid="0" groupnode="0" />
               </ddscontrol>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Events_IS" left="5446" top="5998" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3545" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Events_IS" left="5420" top="6024" logicalid="13" controlid="3" masterid="0" hint1="0" hint2="0" width="3545" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e0000d90d000088130000" />
                 </control>
@@ -555,7 +641,7 @@
                 </layoutobject>
                 <shape groupshapeid="0" groupnode="0" />
               </ddscontrol>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Truths_IS" left="5631" top="0" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3122" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Truths_IS" left="5631" top="0" logicalid="14" controlid="4" masterid="0" hint1="0" hint2="0" width="3122" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e0000320c0000f40d0000" />
                 </control>
@@ -566,7 +652,7 @@
                 </layoutobject>
                 <shape groupshapeid="0" groupnode="0" />
               </ddscontrol>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Users_IS" left="179" top="7321" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="2302" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Users_IS" left="179" top="7321" logicalid="15" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="2302" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000fe080000" />
                 </control>
@@ -577,7 +663,7 @@
                 </layoutobject>
                 <shape groupshapeid="0" groupnode="0" />
               </ddscontrol>
-              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8691" top="8072" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="2974" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8665" top="8072" logicalid="16" controlid="6" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobj>
                     <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -593,11 +679,11 @@
                 <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="3" sourceattachpoint="12" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
                   <point x="11365" y="8471" />
                   <point x="10165" y="8471" />
-                  <point x="10165" y="8498" />
-                  <point x="8991" y="8498" />
+                  <point x="10165" y="8524" />
+                  <point x="8965" y="8524" />
                 </connector>
               </ddscontrol>
-              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5693" top="10698" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="799" height="3174" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5693" top="10724" logicalid="17" controlid="7" masterid="0" hint1="0" hint2="0" width="799" height="3148" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobj>
                     <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -613,11 +699,11 @@
                 <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="3" sourceattachpoint="0" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
                   <point x="6092" y="13372" />
                   <point x="6092" y="12185" />
-                  <point x="6118" y="12185" />
-                  <point x="6118" y="10998" />
+                  <point x="6092" y="12185" />
+                  <point x="6092" y="11024" />
                 </connector>
               </ddscontrol>
-              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5693" top="3073" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="799" height="3225" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5693" top="3073" logicalid="18" controlid="8" masterid="0" hint1="0" hint2="0" width="799" height="3251" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobj>
                     <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -633,11 +719,11 @@
                 <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="3" sourceattachpoint="1" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
                   <point x="6092" y="3572" />
                   <point x="6092" y="4785" />
-                  <point x="6118" y="4785" />
-                  <point x="6118" y="5998" />
+                  <point x="6092" y="4785" />
+                  <point x="6092" y="6024" />
                 </connector>
               </ddscontrol>
-              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2879" top="8073" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="2867" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2879" top="8073" logicalid="19" controlid="9" masterid="0" hint1="0" hint2="0" width="2841" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobj>
                     <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -652,12 +738,12 @@
                 </layoutobject>
                 <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="3" sourceattachpoint="13" destattachpoint="22" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
                   <point x="3179" y="8472" />
-                  <point x="4312" y="8472" />
-                  <point x="4312" y="8498" />
-                  <point x="5446" y="8498" />
+                  <point x="4299" y="8472" />
+                  <point x="4299" y="8524" />
+                  <point x="5420" y="8524" />
                 </connector>
               </ddscontrol>
-              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2879" top="7523" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="2867" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2879" top="7523" logicalid="20" controlid="10" masterid="0" hint1="0" hint2="0" width="2841" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobj>
                     <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -672,9 +758,9 @@
                 </layoutobject>
                 <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="3" sourceattachpoint="11" destattachpoint="20" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
                   <point x="3179" y="7922" />
-                  <point x="4312" y="7922" />
-                  <point x="4312" y="7948" />
-                  <point x="5446" y="7948" />
+                  <point x="4299" y="7922" />
+                  <point x="4299" y="7974" />
+                  <point x="5420" y="7974" />
                 </connector>
               </ddscontrol>
             </dds>
@@ -723,6 +809,15 @@
           <Attributes>
             <Attribute>
               <AttributeID>Truth Id</AttributeID>
+            </Attribute>
+            <Attribute>
+              <AttributeID>Category</AttributeID>
+            </Attribute>
+            <Attribute>
+              <AttributeID>Is Reply</AttributeID>
+            </Attribute>
+            <Attribute>
+              <AttributeID>Is Retruth</AttributeID>
             </Attribute>
           </Attributes>
         </Dimension>
@@ -969,8 +1064,7 @@
       <ConnectionString>Provider=MSOLEDBSQL.1;Data Source=131.114.50.57;Persist Security Info=True;Password=;User ID=;Initial Catalog=Group_ID_14_DB</ConnectionString>
       <ConnectionStringSecurity>PasswordRemoved</ConnectionStringSecurity>
       <ImpersonationInfo>
-        <ImpersonationMode>ImpersonateAccount</ImpersonationMode>
-        <Account></Account>
+        <ImpersonationMode>ImpersonateServiceAccount</ImpersonationMode>
         <ImpersonationInfoSecurity>Unchanged</ImpersonationInfoSecurity>
       </ImpersonationInfo>
       <Timeout>PT0S</Timeout>
@@ -993,7 +1087,6 @@
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
-          <Value></Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
@@ -1174,7 +1267,7 @@
                       </connector>
                     </ddscontrol>
                   </dds>
-</DiagramLayout>
+                </DiagramLayout>
                 <ShowRelationshipNames>False</ShowRelationshipNames>
                 <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
                 <DiagramViewPortLeft>-11838</DiagramViewPortLeft>
@@ -1193,15 +1286,15 @@
           <xs:element name="DSV_Truths" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="cc2f512c-f0e5-4629-887c-36ea257b8daa">
             <xs:complexType>
               <xs:choice minOccurs="0" maxOccurs="unbounded">
-                <xs:element name="dbo_Events_IS" msprop:design-time-name="b2b559bc-03be-4676-9dca-5c3318aaa059" msprop:FriendlyName="Events_IS" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Events_IS">
+                <xs:element name="dbo_Events_IS" msprop:DbSchemaName="dbo" msprop:design-time-name="b2b559bc-03be-4676-9dca-5c3318aaa059" msprop:FriendlyName="Events_IS" msprop:TableType="Table" msprop:DbTableName="Events_IS">
                   <xs:complexType>
                     <xs:sequence>
-                      <xs:element name="EventId" msprop:FriendlyName="EventId" msprop:DbColumnName="EventId" msprop:design-time-name="c5e613b9-bc98-4b52-adee-8f83714ff0c7" type="xs:int" minOccurs="0" />
+                      <xs:element name="EventId" msprop:FriendlyName="EventId" msprop:DbColumnName="EventId" msprop:design-time-name="c5e613b9-bc98-4b52-adee-8f83714ff0c7" type="xs:int" />
                       <xs:element name="UserId" msprop:FriendlyName="UserId" msprop:DbColumnName="UserId" msprop:design-time-name="74c37dd0-62d5-4433-b475-6079331241e4" type="xs:int" minOccurs="0" />
                       <xs:element name="AuthorId" msprop:FriendlyName="AuthorId" msprop:DbColumnName="AuthorId" msprop:design-time-name="c8937aae-04fb-4829-93cf-f11f0c837192" type="xs:int" minOccurs="0" />
                       <xs:element name="TruthId" msprop:FriendlyName="TruthId" msprop:DbColumnName="TruthId" msprop:design-time-name="edac8c01-7c11-4371-bdd7-3f8116b7f0db" type="xs:long" minOccurs="0" />
                       <xs:element name="DateId" msprop:FriendlyName="DateId" msprop:DbColumnName="DateId" msprop:design-time-name="a2bafcbd-06b9-4857-a561-0d70631c95dd" type="xs:int" minOccurs="0" />
-                      <xs:element name="EventDateTimeET" msdata:DataType="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" msprop:FriendlyName="EventDateTimeET" msprop:DbColumnName="EventDateTimeET" msprop:design-time-name="a0f282fa-a9d1-4ca2-9469-9661b23b1505" type="xs:anyType" minOccurs="0" />
+                      <xs:element name="EventDateTimeET" msprop:FriendlyName="EventDateTimeET" msprop:DbColumnName="EventDateTimeET" msprop:design-time-name="a0f282fa-a9d1-4ca2-9469-9661b23b1505" type="xs:anyType" minOccurs="0" />
                       <xs:element name="EventType" msprop:FriendlyName="EventType" msprop:DbColumnName="EventType" msprop:design-time-name="02ba5678-05f8-4b2f-ae00-8e620a8d0027" minOccurs="0">
                         <xs:simpleType>
                           <xs:restriction base="xs:string">
@@ -1222,7 +1315,7 @@
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
-                <xs:element name="dbo_Users_IS" msprop:design-time-name="309c23a8-1d72-4241-b301-0b5e65ecd8d3" msprop:FriendlyName="Users_IS" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Users_IS">
+                <xs:element name="dbo_Users_IS" msprop:DbSchemaName="dbo" msprop:design-time-name="309c23a8-1d72-4241-b301-0b5e65ecd8d3" msprop:FriendlyName="Users_IS" msprop:TableType="Table" msprop:DbTableName="Users_IS">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="UserId" msprop:FriendlyName="UserId" msprop:DbColumnName="UserId" msprop:design-time-name="707092c2-585f-4f9c-ad42-881bb22f6f4f" type="xs:int" />
@@ -1237,7 +1330,7 @@
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
-                <xs:element name="dbo_EventDates_IS" msprop:design-time-name="0bf784f6-d98a-4157-9e98-f669d7f62366" msprop:FriendlyName="EventDates_IS" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="EventDates_IS">
+                <xs:element name="dbo_EventDates_IS" msprop:DbSchemaName="dbo" msprop:design-time-name="0bf784f6-d98a-4157-9e98-f669d7f62366" msprop:FriendlyName="EventDates_IS" msprop:TableType="Table" msprop:DbTableName="EventDates_IS">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="DateId" msprop:FriendlyName="DateId" msprop:DbColumnName="DateId" msprop:design-time-name="6e3e5c2f-0e9f-4e7c-a3e1-2b172b98f495" type="xs:int" />
@@ -1255,7 +1348,7 @@
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
-                <xs:element name="dbo_Truths_IS" msprop:design-time-name="761d8177-d298-4dd6-a91e-8a3730b676a8" msprop:FriendlyName="Truths_IS" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Truths_IS">
+                <xs:element name="dbo_Truths_IS" msprop:DbSchemaName="dbo" msprop:design-time-name="761d8177-d298-4dd6-a91e-8a3730b676a8" msprop:FriendlyName="Truths_IS" msprop:TableType="Table" msprop:DbTableName="Truths_IS">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="TruthId" msprop:FriendlyName="TruthId" msprop:DbColumnName="TruthId" msprop:design-time-name="2918c355-22e4-4348-9226-30401dc4f3cf" type="xs:long" />
@@ -1308,21 +1401,21 @@
               <xs:selector xpath=".//EventTypes" />
               <xs:field xpath="EventType" />
             </xs:unique>
-            <xs:keyref name="FK__Events_IS__Autho__4277DAAA" refer="dbo_Users_IS_Constraint1">
+            <xs:keyref name="FK__Events_IS__Truth__436BFEE3" refer="dbo_Truths_IS_Constraint1">
               <xs:selector xpath=".//dbo_Events_IS" />
-              <xs:field xpath="AuthorId" />
-            </xs:keyref>
-            <xs:keyref name="FK__Events_IS__DateI__4460231C" refer="dbo_EventDates_IS_Constraint1">
-              <xs:selector xpath=".//dbo_Events_IS" />
-              <xs:field xpath="DateId" />
+              <xs:field xpath="TruthId" />
             </xs:keyref>
             <xs:keyref name="FK__Events_IS__UserI__4183B671" refer="dbo_Users_IS_Constraint1">
               <xs:selector xpath=".//dbo_Events_IS" />
               <xs:field xpath="UserId" />
             </xs:keyref>
-            <xs:keyref name="FK__Events_IS__Truth__436BFEE3" refer="dbo_Truths_IS_Constraint1">
+            <xs:keyref name="FK__Events_IS__DateI__4460231C" refer="dbo_EventDates_IS_Constraint1">
               <xs:selector xpath=".//dbo_Events_IS" />
-              <xs:field xpath="TruthId" />
+              <xs:field xpath="DateId" />
+            </xs:keyref>
+            <xs:keyref name="FK__Events_IS__Autho__4277DAAA" refer="dbo_Users_IS_Constraint1">
+              <xs:selector xpath=".//dbo_Events_IS" />
+              <xs:field xpath="AuthorId" />
             </xs:keyref>
           </xs:element>
           <xs:annotation>
