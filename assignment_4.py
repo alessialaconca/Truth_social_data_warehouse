@@ -3,6 +3,19 @@ import csv
 import shutil
 from pathlib import Path
 
+
+def intero(valore):
+    if valore == "":
+        return ""
+    return str(int(float(valore)))
+
+
+def mb(valore):
+    if valore == "":
+        return ""
+    return str(round(float(valore), 1))
+
+
 # i dati si leggono da punto_1 e i risultati si salvano in punto_4
 cartella = Path("punto_1")
 cartella_output = Path("punto_4")
@@ -29,8 +42,7 @@ with open(
 
     lettore = csv.DictReader(file_input)
 
-    # DateId rimane in events perché è la chiave esterna;
-    # stesso ordine delle colonne usato nel caricamento del punto 5
+    # DateId rimane in events perché è la chiave esterna
     colonne_events = [
         "event_id",
         "event_type",
@@ -72,6 +84,7 @@ with open(
                 colonna: riga[colonna]
                 for colonna in colonne_events
             }
+            nuova_riga["MediaSizeMB"] = mb(nuova_riga["MediaSizeMB"])
 
             scrittore.writerow(nuova_riga)
 
@@ -96,26 +109,14 @@ with open(
 # -----
 
 
-def leggi_csv(nome_file):
-    percorso = cartella / nome_file
-
-    with open(percorso, "r") as file:
-        return list(csv.DictReader(file))
-
-events = leggi_csv("events.csv")
-truths = leggi_csv("truths.csv")
-users = leggi_csv("users.csv")
-
-# ---
-
-def pulisci_csv(nome_file, colonna_id, colonne_da_rimuovere):
+def pulisci_csv(nome_file, nome_output, colonna_id, colonne_da_rimuovere, formati):
     file_originale = cartella / nome_file
-    file_pulito = cartella_output / nome_file
+    file_pulito = cartella_output / nome_output
 
     id_gia_scritti = set()
 
     with open(
-        file_originale, "r"
+        file_originale, "r", encoding="utf-8", newline=""
     ) as file_input:
 
         lettore = csv.DictReader(file_input)
@@ -126,13 +127,15 @@ def pulisci_csv(nome_file, colonna_id, colonne_da_rimuovere):
             if colonna not in colonne_da_rimuovere
         ]
 
+        # fine riga "\n" visto che la connessione truths dell'assignment 7 poi usa LF
         with open(
-            file_pulito, "w"
+            file_pulito, "w", encoding="utf-8", newline=""
         ) as file_output:
 
             scrittore = csv.DictWriter(
                 file_output,
-                fieldnames=colonne_da_mantenere
+                fieldnames=colonne_da_mantenere,
+                lineterminator="\n"
             )
 
             scrittore.writeheader()
@@ -147,19 +150,31 @@ def pulisci_csv(nome_file, colonna_id, colonne_da_rimuovere):
                         for colonna in colonne_da_mantenere
                     }
 
+                    # id interi senza float o notazione scientifica e con MB a solo un decimale
+                    for colonna, formato in formati.items():
+                        nuova_riga[colonna] = formato(nuova_riga[colonna])
+
                     scrittore.writerow(nuova_riga)
                     id_gia_scritti.add(valore_id)
 
-    print(nome_file, "- righe rimaste:", len(id_gia_scritti))
+    print(nome_output, "- righe rimaste:", len(id_gia_scritti))
+
 
 
 
 pulisci_csv(
     nome_file="truth_definitivo_con_categorie.csv",
+    nome_output="truths.csv",
     colonna_id="truth_id",
-    colonne_da_rimuovere=['timestamp', 'stato', 'regione', 'post_timezone_et', 'like_count', 'retruth_count', 'reply_count', 'post_datetime']
+    colonne_da_rimuovere=['timestamp', 'stato', 'regione', 'post_timezone_et', 'like_count', 'retruth_count', 'reply_count', 'post_datetime'],
+    formati={
+        "user_id": intero,
+        "truth_retruthed": intero,
+        "OriginalTruthId": lambda valore: intero(valore) or "0",
+        "MediaSizeMB": mb,
+    }
 )
 
 
-# truths e users non cambiano: si copiano in punto_4
+# users non cambia si copia e basta
 shutil.copy(cartella / "users.csv", cartella_output / "users.csv")
