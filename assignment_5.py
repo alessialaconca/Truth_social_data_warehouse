@@ -15,7 +15,7 @@ conn = pyodbc.connect(
 cursor = conn.cursor()
 cursor.fast_executemany = True
 
-BASE_DIR = Path.home() / "Documents" / "GitHub" / "Lab_DS" / "punto_4"
+BASE_DIR = Path("punto_4")
 
 
 def to_int(val):
