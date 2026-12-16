@@ -11,8 +11,8 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Assignment_7"
   DTS:PackageType="5"
-  DTS:VersionBuild="78"
-  DTS:VersionGUID="{F1732CD4-5506-4ABA-9178-EAA0C05ACDF8}">
+  DTS:VersionBuild="79"
+  DTS:VersionGUID="{7A03CB80-D29F-4185-BDD7-AE97B89DE050}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -29,7 +29,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABWyQmV3qoX8tGM+vHbfOYKHmnR+o51afVNpcwMRGTbCwAAAAAOgAAAAAIAACAAAAB5F40Peu/X8M3KUcZfEiK8sIg4k8oXggxNT8jvB8vvJCAAAABXqolXbDnS+XAPrrTU8tcfskb3upVVEDA8xMseBln/nkAAAACG+pdaRL1UxyMpjKiftNeYPTqxMvZ7K1yD2SZ/y3JA5Gxxti2McDm0Xu1TdWMuXjpB540U9iCNlFalEDRL1rLk</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADdN2CAkxm3k1gJA49xN5VYAIeNX53+P5WCTYbCLu3umQAAAAAOgAAAAAIAACAAAAD6ge+jGxhErU5ToE0wn1LcAGcQZ6KveEvJRaZgUuz8JiAAAAAkUMgCrAcSDwsWFB3PCIRBy3+nHGZtFOABZZUx/o/svEAAAACuZ/VCrYaxXgrA7SOi9pT+/AeDJkiBFsXa5xWGtkvRLWTg1fwvjmVC37EI9DR3VBSaVMipjNxVMhPfrAq2Dy8m</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -46,7 +46,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAC/x3jYVx6mudO+esvISGFzOBzFp2tCEyOoZFhYq1plAwAAAAAOgAAAAAIAACAAAAAE/RZCZrekGkIKsmO8NoKVRVscU5zMd20QgLgrKBR/uCAAAABIAY19900LbtZ7wo3Q34Y8n090xSUBkIQgCKUBWWBmrUAAAAC6w4OuWatTBDSEjwgclzGbhjwsfeudavuVFvB5AaeED3yIRqDfAF/FkDHmZpIaLsG2BtC5LZigvmXo3njL98R4</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAC3iQiPG01nf5sFQG9mgBRqkuI7+blYB1+zztQRbeDIZwAAAAAOgAAAAAIAACAAAAAl0+A0donxaNFXodKAkzuF8HfKq3spiHqPCoBpg/hn0SAAAAB5OigEK42qQlp9xuuqux3dhrQmcNUJRxnqQGs38LA8+EAAAAA8KDT0ux7vVMM1vQCMg27uyX/x9zRj6PswD4BMNINVezBw2Wotens7vru7js7QqY1w5JcpTd7VIrXZGFyKo4Z2</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -63,7 +63,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAtIUIjyPA2/853phkRjRf0NSiyg1zoEbHafTCNqvBLzwAAAAAOgAAAAAIAACAAAAC3UQ8NLeDEB+UX5I2+8m2lghvhMUor1V8leREMD7RtUiAAAABEYGypsFQYWq45tH2cbIVcvQbTw2X68WHQUrNFVgPpsEAAAADLH+Lp8ryHaP1TsicvCsvxzyGodrt1ux1UPvTbQ/ZHRsHBhh0A3v75ODtbhh0Hjlh1Fw1EMasnt5SYZ5AyhOO3</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACo9o9GHinirvLr3E8pr3zO6vPh9uK38mrKqdf78ciQOQAAAAAOgAAAAAIAACAAAAB0GMnxcYJDCOB0kjExSatKQJPiex5oImNioWBKeX5akyAAAACxWOnyA6W7DrQYo0b5Y+XcZ/6IBHbGfQYSLxhzY9Qg2EAAAAAk3Ya1teIop19lh/nYH5BZRGQdKOJm2W/tyktuH6leuwQcHrtVp9fp/Y6ghGvkpYF2nP4k3nROMGF6sqvplMJi</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -1662,7 +1662,7 @@
                   dataType="System.String"
                   description="Comando SQL da eseguire."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
@@ -1863,7 +1863,7 @@
                   dataType="System.String"
                   description="Comando SQL da eseguire."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
@@ -2066,7 +2066,7 @@
                   dataType="System.String"
                   description="Comando SQL da eseguire."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">SELECT *
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT *
 FROM [ProjectAdditionalData2627].[dbo].[events];</property>
                 <property
                   dataType="System.String"
@@ -2237,13 +2237,13 @@ FROM [ProjectAdditionalData2627].[dbo].[events];</property>
                   description="Specifica l'istruzione SQL che genera la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
                 <property
                   dataType="System.String"
                   description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommandParam"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select * from () [refTable]
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from () [refTable]
 where [refTable].[user_id] = ? and [refTable].[EventType] = ? and [refTable].[TruthIdFinale] = ?</property>
                 <property
                   dataType="System.Int32"
@@ -2443,13 +2443,13 @@ where [refTable].[user_id] = ? and [refTable].[EventType] = ? and [refTable].[Tr
                   description="Specifica l'istruzione SQL che genera la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]</property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]</property>
                 <property
                   dataType="System.String"
                   description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommandParam"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select * from (select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]) [refTable]
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]) [refTable]
 where [refTable].[truth_id] = ?</property>
                 <property
                   dataType="System.Int32"
@@ -2940,7 +2940,6 @@ where [refTable].[truth_id] = ?</property>
       DTS:refId="Package\Data Flow Task"
       DTS:CreationName="Microsoft.Pipeline"
       DTS:Description="Data Flow Task"
-      DTS:Disabled="True"
       DTS:DTSID="{AA3EB9EA-F44F-4FB6-A0F0-013AAAC6F492}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
@@ -3132,7 +3131,7 @@ where [refTable].[truth_id] = ?</property>
                   dataType="System.String"
                   description="Comando SQL da eseguire."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
@@ -3729,7 +3728,7 @@ where [refTable].[truth_id] = ?</property>
                   dataType="System.String"
                   description="The SQL command to be executed."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
                 <property
                   dataType="System.Int32"
                   description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -4231,7 +4230,7 @@ where [refTable].[truth_id] = ?</property>
                   dataType="System.String"
                   description="Comando SQL da eseguire."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">SELECT *
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT *
 FROM [ProjectAdditionalData2627].[dbo].[events];</property>
                 <property
                   dataType="System.String"
@@ -4402,13 +4401,13 @@ FROM [ProjectAdditionalData2627].[dbo].[events];</property>
                   description="Specifica l'istruzione SQL che genera la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]</property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]</property>
                 <property
                   dataType="System.String"
                   description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
                   expressionType="Notify"
                   name="SqlCommandParam"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select * from (select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]) [refTable]
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select truth_id, TruthIdFinale, AuthorId, PostDateTimeET, CAST(Hashtag AS NVARCHAR(512)) AS Hashtag, MediaSizeMB from [dbo].[TruthsLookup_IS]) [refTable]
 where [refTable].[truth_id] = ?</property>
                 <property
                   dataType="System.Int32"

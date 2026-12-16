@@ -36,9 +36,7 @@ colonne_event_dates = [
 date_trovate = {}
 
 # crea il nuovo events senza le colonne spostate
-with open(
-    file_events, "r"
-) as file_input:
+with open(file_events, "r", encoding="utf-8", newline="") as file_input:
 
     lettore = csv.DictReader(file_input)
 
@@ -55,9 +53,7 @@ with open(
         'MediaSizeMB'
     ]
 
-    with open(
-        cartella_output / "events.csv", "w"
-    ) as file_output:
+    with open(cartella_output / "events.csv", "w", encoding="utf-8", newline="") as file_output:
 
         scrittore = csv.DictWriter(
             file_output,
@@ -88,9 +84,7 @@ with open(
 
             scrittore.writerow(nuova_riga)
 
-with open(
-    file_event_dates, "w"
-) as file_output:
+with open(file_event_dates, "w", encoding="utf-8", newline="") as file_output:
 
     scrittore = csv.DictWriter(
         file_output,

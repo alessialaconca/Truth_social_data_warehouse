@@ -26,26 +26,26 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">UTENTE-Q3NL7IKE</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAACAAAAAAAQZgAAAAEAACAAAAAS0oN1OK2uVrrDQLaj8xJp6YYW0EIAG/Zr+bK13SvtlgAAAAAOgAAAAAIAACAAAACdVPuDThY39EML9oPrFnFvFKGZtfuVJ23DUf1F7g4HNJAAAAC1sRn2XhW5Yx5+69LJTbnWPEiJ4+u4o59hPycPbzpznvBXAWYk/ArHeY8HdPbHFj7lcTeb8n0nkr8mtSHOKxdYTy4ORFx5ZbIGVQd+PUt+yddVdi5u80BXq5FBLVQdsWUTfUswt2d5TM4sqokKnSndqsq+gJ+Pgr8FkS+jOgOMgesJpXrA68vvaD66zgOg/C9AAAAA9GmLEMYQl2LjFruT1p3ucpnWIZs6GlbXVhsYkAM38jRdqzvhhFeDUd4p2WbAhvFscpBilHvbspdPYlqVIkG7HQ==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAACAAAAAAAQZgAAAAEAACAAAADaIg0GlHPbw9DtNcbc2aVskJBnQYcAiZOQSUXMznN3aQAAAAAOgAAAAAIAACAAAAAKIUM3T/+xTYFldiyjLstHf7y+nk0vC47CUWS6P/HAppAAAACFKLuh2eX1bsw+JOn5OjyLF6oCsSGCTQXCratTEtdKN6cU8TY7KXxPb681HlapOyyChJbCE+q+N9GMjT8k6NfubSY0mqpB0MGGV0ILxPnuv588ybjn9V7+as5KezdrjuKveg++5SRUi+V1spHOufjzDgD7IRxa+9lZk4gpqQhy45Tc5z3ZTOT6fZrLB6GRGSVAAAAAhJ8slfoMdyGAsoGulsPbPEfdOqJ8fVgcloy5VrAl5q1GaLzrDOHYFZgDKSLEOL+QID/sZqOVuHVPvOfGEq8Atg==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
-          <SSIS:Package SSIS:Name="Package.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="Assignment_7 (1).dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers />
         <SSIS:DeploymentInfo>
           <SSIS:ProjectConnectionParameters />
           <SSIS:PackageInfo>
-            <SSIS:PackageMetaData SSIS:Name="Package.dtsx">
+            <SSIS:PackageMetaData SSIS:Name="Assignment_7 (1).dtsx">
               <SSIS:Properties>
-                <SSIS:Property SSIS:Name="ID">{E4AD7F7E-A98C-4C8F-BC1C-89F5B8D3BFDA}</SSIS:Property>
-                <SSIS:Property SSIS:Name="Name">Package</SSIS:Property>
+                <SSIS:Property SSIS:Name="ID">{F88AE857-FA6B-4CD1-8CDD-DEB4EDD45C33}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Assignment_7</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">75</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">81</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{AD7CDDA6-1E3D-405E-8D66-E6A54A9FAD20}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{A8E02529-BFB8-458C-8443-C261B4AD408F}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -78,7 +78,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{DFF15C2C-6E28-43B1-A977-59115673B2F4}131.114.50.57.Group_ID_14;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{16DD74FA-891C-4EF8-8E49-248912F1929A}131.114.50.57.Group_ID_14;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -226,7 +226,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{CF971F40-A086-409F-AD3B-6BEEE8AB6C65}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{7B6DE933-12F3-420C-AEB0-51B3F6B24D5F}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -374,7 +374,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=ProjectAdditionalData2627;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{7BA7F3C1-032C-4A9A-B996-4DD87B914196}131.114.50.57.ProjectAdditionalData2627.Group_ID_14 1;Auto Translate=False;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=ProjectAdditionalData2627;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{4E9EDAED-F251-4541-8C46-9CC8373688EF}131.114.50.57.ProjectAdditionalData2627.Group_ID_14 1;Auto Translate=False;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
