@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">UTENTE-Q3NL7IKE</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAACAAAAAAAQZgAAAAEAACAAAACitCiUzVddVPLLoFOaABsZkrX+b4TquJ2IfdSmHdog7QAAAAAOgAAAAAIAACAAAABFKJlu4hCfjYPl+luOYPbaZwyxnenXUbaU7Lbj+piaW5AAAAB2/ZyOjR/3g/7H7WF3/yElGC1aJ63H8PRl3Hz8Nm8EaMAE2quEHDQsuiLp0eCa2EzErVVFXRT3wuOoDcQOMqTV8Iwuje5PH96KxgfdTJeaOVoOKLZsLV0SWzsYMt42Y+XoMD/L0cCUv6vtryhq49XA5Q+KjpmFeos9opWFOWtyulwlTTWxruyPnzgSkhZCMblAAAAAbVlJcZtCbKio80cAiGYywa1xNWVZ9bvUamn8q7ski4rC1SKKfuymsy1qid8S9rF6yCz/G79zF9gRJtP2v0T7Og==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAACAAAAAAAQZgAAAAEAACAAAAAHs80YVWgZTHA+YxnLUB58DstjtGkoaZ6GzuZ3V2TolAAAAAAOgAAAAAIAACAAAAAtkdLt+k7gNMSe6tNGzl/3PjMHG8rFhTE45qn+BpmEaJAAAACY3Ia7InKX3XWNfxhpohG5fZGyXdA52vyiVSG8rTFd2iGFRrfVzahE4tAkQIR65OztZRJoue4G67hwrhNdX/oO2PvW88LGVNM3/gGvcAR0QSfogxtvYdDpIHlIfZbG7OF/U414HIj+qbrU4qfaJo4W+aURNFL9969huPCGIJh/apsi7LJma6C5sr6fcCljApxAAAAAXUXEU4R+jZc8jxlkAy/NBwPAIgeRDrwJUzVurka1h1WZK6MwYW1BOfBAuhD3dbp/rAsSsziQmXjCvYUIvhmoFg==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -42,10 +42,10 @@
                 <SSIS:Property SSIS:Name="Name">Assignment_7</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">79</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">83</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{B6879157-CD64-4B36-A772-C738FB99D9D4}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{CD1C5420-F58C-4B9D-968B-BA3768DDA254}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -78,7 +78,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{16DD74FA-891C-4EF8-8E49-248912F1929A}131.114.50.57.Group_ID_14;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=Group_ID_14_DB;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{16DD74FA-891C-4EF8-8E49-248912F1929A}131.114.50.57.Group_ID_14;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -138,6 +138,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Group_ID_14_DB</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -226,7 +227,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{7B6DE933-12F3-420C-AEB0-51B3F6B24D5F}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=Group_ID_14_DB;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{7B6DE933-12F3-420C-AEB0-51B3F6B24D5F}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -286,6 +287,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Group_ID_14_DB</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -374,7 +376,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=ProjectAdditionalData2627;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{4E9EDAED-F251-4541-8C46-9CC8373688EF}131.114.50.57.ProjectAdditionalData2627.Group_ID_14 1;Auto Translate=False;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=ProjectAdditionalData2627;Provider=MSOLEDBSQL.1;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-Package-{4E9EDAED-F251-4541-8C46-9CC8373688EF}131.114.50.57.ProjectAdditionalData2627.Group_ID_14 1;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>

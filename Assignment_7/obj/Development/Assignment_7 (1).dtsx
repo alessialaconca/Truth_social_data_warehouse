@@ -11,8 +11,8 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Assignment_7"
   DTS:PackageType="5"
-  DTS:VersionBuild="81"
-  DTS:VersionGUID="{A8E02529-BFB8-458C-8443-C261B4AD408F}">
+  DTS:VersionBuild="85"
+  DTS:VersionGUID="{839C1F33-0D0F-42C0-879F-BC0D5461C14E}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -25,11 +25,11 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{16DD74FA-891C-4EF8-8E49-248912F1929A}131.114.50.57.Group_ID_14;">
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=Group_ID_14_DB;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{16DD74FA-891C-4EF8-8E49-248912F1929A}131.114.50.57.Group_ID_14;">
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAD0F/EDkCTzYR1yqMgr0NTyBBIUQBNna+9Mlg+qiRRMgAAAAAOgAAAAAIAACAAAAB5c2UN2+rifQ4B+tD4bpS63es5nNZ3Ohj/QXJGkx0tjSAAAAArnKk8pI4En7C2jeaCkeWlBA7WVe1frKwGsMDvncy+b0AAAADW2jtuAKHpOTsZSptvU0+Dl08B9LsbJ0x8RvFVrRWIVnUNC6TpdQ5Ssn/Jcj8nRtBqxjT7nYvHGh+trB34ewuG</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAICSywhFvVwLPru37YkV4HWwEcEECuOC5HZGkLq33MgwAAAAAOgAAAAAIAACAAAACq/P8QTK0tzhsWVu9aiDroEeW4VVNs1tRibIgBHDR14yAAAAD9M1sIeipSOht+gOTjS7MTxSKZLqppQ5SSD6kf8Pp4GkAAAABXO9noaL0h7UrL1qT0eEwLsVKF3OlNsatrteWAgdzfUzhMDCThdpjDsWvGJsfu1gKfuKEHMvj0bCks3GPxuzEM</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -42,11 +42,11 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{7B6DE933-12F3-420C-AEB0-51B3F6B24D5F}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;">
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=Group_ID_14_DB;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{7B6DE933-12F3-420C-AEB0-51B3F6B24D5F}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;">
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAA3tS5XRWlAKDtwzkfDZkbGkjCRQp5gDRIbEWKUZWodoQAAAAAOgAAAAAIAACAAAAAd9P6VUUOGa2K50413ANlEuWw3vrJeHlt262TBp7ayWiAAAAC29xgn+SdtC5t+jLZciOEgyTnIIBNGDe65bsIdcm88x0AAAAAlKQtPWUL3LhC/vjSI5V8gfhgtg3vbOchHG0W7PpW6935LDFLDDn/hfAIJG2/wipG/3+S1fLZ/Y0SmK5LjW7Xd</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACP2oF4rZSpJBtRqC6rlPlW8zNv5ezV/nLLJsZ6APi6yQAAAAAOgAAAAAIAACAAAABOjBgIV9ae14r92UXBzQt3dFJRfrCGrJGe1zCz6DyOwyAAAACYCuihJw6krMD15d6n0u1QdOTrOqS5eMtiHprpgzqYrEAAAABuyFZ7iNEz39ajXLv5ivpdyk1Ow8HLORa8yUXOf/0T8i+y5L7rSMivZNr4bzlLLZcs1sLdcnWt+sZser/O/9PW</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -59,11 +59,11 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=ProjectAdditionalData2627;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{4E9EDAED-F251-4541-8C46-9CC8373688EF}131.114.50.57.ProjectAdditionalData2627.Group_ID_14 1;Auto Translate=False;">
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=ProjectAdditionalData2627;Provider=MSOLEDBSQL.1;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-Package-{4E9EDAED-F251-4541-8C46-9CC8373688EF}131.114.50.57.ProjectAdditionalData2627.Group_ID_14 1;">
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAD/ENSmvUekMpL02VBT6zAZQBqQ5rC3m3REAUkbN3zrwwAAAAAOgAAAAAIAACAAAAAAH+jHqj3F2fy17pk2gRnlHxf1d2HO3SmWeUUE0HF1gyAAAACHei8l7jc4JG9ZrqbYK3VCGZSo354jtPkMmCa/J/gWOEAAAABYe4W/XHjpXCB9Btnj3/99ViUoYKd8qMwclUhGIKE0VPm7FUVaiPrQz+1xnTIEO+lKtFbg+9M2wpzZrsSosgCU</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAD9BWjsdE4YZkfgFJOkPF5CswkowSNQ8j22nUGy1sRnzQAAAAAOgAAAAAIAACAAAADnFefkoGalnYxLlU+HlZ3X3buY8cEiAAmmBHvPo2u09CAAAADxgR2J+nGJy8eVjQYIv0grBTm2WHUR4l7lp3yZYwdcV0AAAAA3b3zb7qSoHH/72bZMsQeqUzJp++YM/YXfAh7LSgPKsCzaeG9caRwEIUu1bi5J61JRjmNPEn+Gjzmnp3L6rvvN</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -392,7 +392,6 @@
       DTS:CreationName="Microsoft.Pipeline"
       DTS:DelayValidation="True"
       DTS:Description="Attività Flusso di dati"
-      DTS:Disabled="True"
       DTS:DTSID="{98C8B03E-1400-4B4E-9063-8D311AC1924F}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
@@ -782,7 +781,6 @@
       DTS:CreationName="Microsoft.Pipeline"
       DTS:DelayValidation="True"
       DTS:Description="Attività Flusso di dati"
-      DTS:Disabled="True"
       DTS:DTSID="{2E246A07-2990-4758-B128-A3E853ABD1CE}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
@@ -3874,7 +3872,6 @@ where [refTable].[truth_id] = ?</property>
       DTS:refId="Package\Primo Evento"
       DTS:CreationName="Microsoft.Pipeline"
       DTS:Description="Attività Flusso di dati"
-      DTS:Disabled="True"
       DTS:DTSID="{B88AF4D7-B4A8-45BD-A95C-3824F69C782A}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
@@ -4856,7 +4853,7 @@ where [refTable].[truth_id] = ?</property>
     design-time-name="Package\Appoggio">
     <LayoutInfo>
       <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="188,42"
           Id="Package\Appoggio\Trasformazione cache"
@@ -4884,7 +4881,9 @@ where [refTable].[truth_id] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>

@@ -11,8 +11,8 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Assignment_7"
   DTS:PackageType="5"
-  DTS:VersionBuild="82"
-  DTS:VersionGUID="{F3A0D907-901E-41CC-861B-1CEDC90F03D9}">
+  DTS:VersionBuild="86"
+  DTS:VersionGUID="{609D76D2-0DE9-4021-B0CA-7B60C7AFA292}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -29,7 +29,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAB3w1nlhmC3abuup4KhrOLxNZ08Ywp0mRAzV4DpukkQIgAAAAAOgAAAAAIAACAAAAB2df2w6aBow9NMd1lx1Gf6dxVikoRBfjegF2LeZUnYVCAAAACCIiYHBfcnGN081nDzJZ+ifw33WDOqVYz3Rq9Yozckw0AAAAB1k2+dZoclZEHAWs+qSrWUyqbVg4zpxzFy3yDsFf8aFMgN2gd+3BvdT1mN9eXcYpJytLiJuNV6qlRFrUuc23YQ</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABz7EY63a1i1xOJyDsvE3aQaeeBHBtF5ABo2mQ3+04nPwAAAAAOgAAAAAIAACAAAACdbkf6gY8glMfTHVvT7V6e+ElIsf+0EKOaa55AVoMZviAAAAAnrMpW73q26zip02AL+41KQ1NuWe8KMBAMQFicn5DUA0AAAADFdr0wHFONbOReOGICb/lffp4nzK79sd14q5PH7VAGlxZ3ud9a4LrurKBJRFBqJBLI1Pqi5Pf6VS6z4D1ceBqv</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -42,11 +42,11 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package-{7B6DE933-12F3-420C-AEB0-51B3F6B24D5F}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;">
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=Group_ID_14_DB;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{7B6DE933-12F3-420C-AEB0-51B3F6B24D5F}131.114.50.57.ProjectAdditionalData2627.Group_ID_14;">
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAB6ZbbOHPNhdwbsfDxFHrvxFcsKDHB9eTgj5eItuUY7PwAAAAAOgAAAAAIAACAAAAB7kJMqzb3uXVgAYoET0qXynZ1zOsnUg89CJn0QORprGiAAAACl0NScjXAgsoGgG48C7vV5xyCnLoy2S8iiJOTR6tRZmkAAAACatFyNvF7Fo8oTTWg8vEkWP55hJBEIWvXRZFbubQLA8Fme8cU2swj+lYLdJOf2UNxyLEJxv+8KeZNT9F6aqVet</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABxprZTpbPI+kTAbtkK6oiWSUUBpwI4qb13Wb0hG/gb0AAAAAAOgAAAAAIAACAAAACCdUTpwV+fMZW0UFQkKmZPSbHanj3O0Pku5Jm1TRDkqyAAAACGepTrPiwT2/UPbRmGJS/71iCgm6swYstwoSNU50kzdkAAAAAq4vlwWHx3kh3i7EtZrEJf9QR5fk/Mm8vrMGoEQeb2rC8GZJb2lwRsf1BpyYFBz6EOO9z/0s8SkRd1VQCYGwWh</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -59,11 +59,11 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=ProjectAdditionalData2627;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package-{4E9EDAED-F251-4541-8C46-9CC8373688EF}131.114.50.57.ProjectAdditionalData2627.Group_ID_14 1;Auto Translate=False;">
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=ProjectAdditionalData2627;Provider=MSOLEDBSQL.1;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-Package-{4E9EDAED-F251-4541-8C46-9CC8373688EF}131.114.50.57.ProjectAdditionalData2627.Group_ID_14 1;">
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAClTNIuGq4VzoxQMbup+9Ltb9OgcbFZ74eUtXNealEOWwAAAAAOgAAAAAIAACAAAAAgwruonA7aMQGB0h58IeSRdVEmgCeRPuRaGdBMaL+iACAAAAAGbJK2wU1oscHnSo/0mjBW4Qo8QVMPVkBka12xPafweUAAAADKDb+df+GkItPVbZ42OkWbIOqWeGCIPxst+L4sln7XTgRhc8EVWqTscQ+YygKHD1l+Xf8zSMF+5LpIOPf8QypZ</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAC0wBml5GlCOds5I/I7vr6Td+G5KWXzxdvEmHdf6MLIpgAAAAAOgAAAAAIAACAAAAAeSf+UecgHKT8AhB3FXpLSxS8T6nR4gbp0g9nRB1IvwiAAAADJuIhExpHDolE1EmCcWytZtP8DW7E/1egSiqK0V0Me+EAAAAD800Dyx6/rdQ4YCQu9RGQvx4BEdZ7JCFruo2/jFiBEzEflzSBNAUwCWVRUcv6mWxSwfbCO7OoMO4oqQXuWaA0P</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -392,7 +392,6 @@
       DTS:CreationName="Microsoft.Pipeline"
       DTS:DelayValidation="True"
       DTS:Description="Attività Flusso di dati"
-      DTS:Disabled="True"
       DTS:DTSID="{98C8B03E-1400-4B4E-9063-8D311AC1924F}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
@@ -782,7 +781,6 @@
       DTS:CreationName="Microsoft.Pipeline"
       DTS:DelayValidation="True"
       DTS:Description="Attività Flusso di dati"
-      DTS:Disabled="True"
       DTS:DTSID="{2E246A07-2990-4758-B128-A3E853ABD1CE}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
@@ -3874,7 +3872,6 @@ where [refTable].[truth_id] = ?</property>
       DTS:refId="Package\Primo Evento"
       DTS:CreationName="Microsoft.Pipeline"
       DTS:Description="Attività Flusso di dati"
-      DTS:Disabled="True"
       DTS:DTSID="{B88AF4D7-B4A8-45BD-A95C-3824F69C782A}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
@@ -4856,7 +4853,7 @@ where [refTable].[truth_id] = ?</property>
     design-time-name="Package\Appoggio">
     <LayoutInfo>
       <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="188,42"
           Id="Package\Appoggio\Trasformazione cache"
@@ -4884,7 +4881,9 @@ where [refTable].[truth_id] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -4979,7 +4978,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-13.10703125,36.5146484375,26.2140625,9.470703125"
+              BoundingBox="-13.10703125,36.5146484375,67.6034765625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5003,7 +5002,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-98.1038671875,43.9208984375,196.207734375,11.658203125"
+              BoundingBox="-98.1038671875,43.9208984375,237.578515625,11.7119140625"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5027,7 +5026,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="-17.158203125,20.91845703125,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5063,7 +5062,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="55.7584635416665,24.569823434992,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5087,7 +5086,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-66.78587890625,29.1953125,133.5717578125,11.609375"
+              BoundingBox="-66.78587890625,29.1953125,175.308515625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5111,7 +5110,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-66.78587890625,26.9453125,133.5717578125,11.609375"
+              BoundingBox="-66.78587890625,26.9453125,175.308515625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5135,7 +5134,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="-17.158203125,21.41845703125,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5171,7 +5170,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="225.091796875,62.5,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5207,7 +5206,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="68.841796875,52,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5231,7 +5230,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="-17.158203125,6.91845703125,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5267,7 +5266,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="-11.158203125,30.5,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5291,7 +5290,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="-17.158203125,7.91845703125,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5315,7 +5314,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="-17.158203125,39.91845703125,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5339,7 +5338,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="-17.158203125,25.41845703125,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5375,7 +5374,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
+              BoundingBox="-8.3248697916667,149.735152487962,34.31640625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5445,7 +5444,7 @@ where [refTable].[truth_id] = ?</property>
     design-time-name="Package\Data Flow Task">
     <LayoutInfo>
       <GraphLayout
-        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="170,42"
           Id="Package\Data Flow Task\Data Conversion 1"
@@ -5467,12 +5466,12 @@ where [refTable].[truth_id] = ?</property>
           Id="Package\Data Flow Task\Data Conversion"
           TopLeft="25.5,107.5" />
         <NodeLayout
-          Size="156,42"
+          Size="151,42"
           Id="Package\Data Flow Task\Flat File Source"
           TopLeft="28,5.5" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Flat File Source Output1]"
-          TopLeft="106,47.5">
+          TopLeft="104.75,47.5">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -5489,7 +5488,9 @@ where [refTable].[truth_id] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="-32.362265625,20.41845703125,64.72453125,11.6630859375"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -5511,7 +5512,9 @@ where [refTable].[truth_id] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="-32.34517578125,20.41845703125,64.6903515625,11.6630859375"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -5545,7 +5548,9 @@ where [refTable].[truth_id] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="-20.862265625,40.25,64.72453125,11.6630859375"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -5567,7 +5572,9 @@ where [refTable].[truth_id] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="-32.34517578125,20.41845703125,64.6903515625,11.6630859375"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -5644,7 +5651,7 @@ where [refTable].[truth_id] = ?</property>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-66.78587890625,76.4453125,133.5717578125,11.609375"
+              BoundingBox="-109.7942578125,76.41845703125,219.588515625,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -5667,7 +5674,9 @@ where [refTable].[truth_id] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="-39.298203125,16.41845703125,78.59640625,11.6630859375"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -5711,7 +5720,9 @@ where [refTable].[truth_id] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="-39.298203125,20.91845703125,78.59640625,11.6630859375"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
