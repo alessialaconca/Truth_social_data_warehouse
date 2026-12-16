@@ -5,14 +5,14 @@
   DTS:CreationName="Microsoft.Package"
   DTS:CreatorComputerName="UTENTE-Q3NL7IKE"
   DTS:CreatorName="UTENTE-Q3NL7IKE\LDS"
-  DTS:DTSID="{BD857CF3-7A5E-4BA6-8D37-F5A58EAD5ABD}"
+  DTS:DTSID="{17BDA42C-09D7-4548-A7B7-B3411C3AAA74}"
   DTS:ExecutableType="Microsoft.Package"
-  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LastModifiedProductVersion="16.0.5270.0"
   DTS:LocaleID="1033"
-  DTS:ObjectName="Package_IsTrump"
+  DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="13"
-  DTS:VersionGUID="{FF41EF0E-D8A8-48F3-80FB-D56783500385}">
+  DTS:VersionBuild="15"
+  DTS:VersionGUID="{847EC5E3-EAED-427B-B834-59730EB67986}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -25,11 +25,11 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=Group_ID_14_DB;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package_IsTrump-{5802F044-E4DF-4F89-8AFD-274D1C71AACA}131.114.50.57.Group_ID_14;">
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=Group_ID_14_DB;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package_IsTrump-{5802F044-E4DF-4F89-8AFD-274D1C71AACA}131.114.50.57.Group_ID_14;">
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACPOuxu7B0Eo5YHQyN9lu7jzBZ28LVmaQdr8bThp0lJeQAAAAAOgAAAAAIAACAAAAAB75wS4wP2aa4OJ0XgrjFvrCKZxLNFYUI0yZ4utpvnMSAAAAAJ0kVUjMqZQ76uW1CBl+c0N1GiQZSlyhh69m03DTNCBEAAAACXtwvucTOixahquQrWxpEE1fJpLGw3RWuNjCLZeKVtqkA+5EcrwUtu5lGP59m60Ta9d6hy+jFfKHLgDmP7LGls</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFFZgJGxirUy0hQP3pMtQZAAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAv+rlGIoA8tMieQQoLmkFfLYrGXrk8frlvilhj6BbkzQAAAAAOgAAAAAIAACAAAAB1NWJHfLHEqFXAI8ckVJt+XT77YfCmfZgiqcT1CUrRpiAAAAC+7hjDsffKMqKPvuxWv3+5vSJMVPKJAv+htpu4PVwuw0AAAADeny6tVbWjZZ3K1pw55Fxyvht86hSTx1Cbui3TwK7l2hqbpgDWXEmiHF03oMDcL1tWzNLqs5YSF8kokWZX9QhV</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -52,10 +52,18 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="21"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Count all"
+              DTS:DTSID="{6ACD6F68-0C33-41C1-8E03-F98260110A18}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
               DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="AuthorId"
-              DTS:DTSID="{E5D757E9-B160-4989-A138-65531426C635}"
+              DTS:DTSID="{DA24D795-FF50-4A34-A2ED-C059D48A08BE}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -64,7 +72,31 @@
               DTS:DataType="130"
               DTS:TextQualified="True"
               DTS:ObjectName="Category"
-              DTS:DTSID="{2E84E828-7D73-43C0-9220-23CC0F517766}"
+              DTS:DTSID="{F0740E02-58A0-4F08-92D4-626D076E0DAB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TotIsTrending"
+              DTS:DTSID="{41F3B581-9B6D-48B9-AF04-9B7B93FD90C6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TotIsFlopping"
+              DTS:DTSID="{6A01C437-BE22-4EF6-9EDA-ACFDCDD9F888}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="IsTrump"
+              DTS:DTSID="{E670305F-4022-4373-B38A-E2B9F060A245}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -72,7 +104,7 @@
               DTS:DataType="5"
               DTS:TextQualified="True"
               DTS:ObjectName="PercentualeTrending"
-              DTS:DTSID="{825DE642-AA51-4DA2-968A-B8CF857F6E0F}"
+              DTS:DTSID="{869A111C-E38D-4343-87DE-38DDA14A1C10}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -80,7 +112,7 @@
               DTS:DataType="5"
               DTS:TextQualified="True"
               DTS:ObjectName="TrendingFactor"
-              DTS:DTSID="{DD3E12A7-90A6-4933-93D8-70869C97C1CE}"
+              DTS:DTSID="{2E03754E-B402-4CA9-8AAD-664A7C316279}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -108,7 +140,7 @@
               DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="AuthorId"
-              DTS:DTSID="{C75514D7-EBDB-4863-A5AF-CF078DEAF50E}"
+              DTS:DTSID="{1D0BB4C0-1A81-45DF-9792-0B9A78EAEECD}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -117,7 +149,7 @@
               DTS:DataType="130"
               DTS:TextQualified="True"
               DTS:ObjectName="Category"
-              DTS:DTSID="{987CCDC9-ECBE-45C8-8DBF-B6C37E0B1EBA}"
+              DTS:DTSID="{ACECE0E9-6733-4239-A9F5-C6EE5927479E}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -125,7 +157,7 @@
               DTS:DataType="5"
               DTS:TextQualified="True"
               DTS:ObjectName="PercentualeTrending"
-              DTS:DTSID="{DD0633A0-04E8-43E8-9FA7-9B8C954EDA70}"
+              DTS:DTSID="{B25E3ED0-F133-4B7D-A6BB-D1A75AB04DF8}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -133,7 +165,7 @@
               DTS:DataType="5"
               DTS:TextQualified="True"
               DTS:ObjectName="TrendingFactor"
-              DTS:DTSID="{13FC1342-85C1-4ABF-93DA-BFAC51FE857D}"
+              DTS:DTSID="{8F5F9FC9-DD5E-43EC-B250-21F72E833ACC}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -1798,13 +1830,13 @@
                   description="Specifies the SQL statement that generates the lookup table."
                   expressionType="Notify"
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select * from [dbo].[Truths_IS]</property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [dbo].[Truths_IS]</property>
                 <property
                   dataType="System.String"
                   description="Specifies a SQL statement that uses parameters to generate the lookup table."
                   expressionType="Notify"
                   name="SqlCommandParam"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select * from (select * from [dbo].[Truths_IS]) [refTable]
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [dbo].[Truths_IS]) [refTable]
 where [refTable].[TruthId] = ?</property>
                 <property
                   dataType="System.Int32"
@@ -2445,7 +2477,7 @@ where [refTable].[TruthId] = ?</property>
                   dataType="System.String"
                   description="The SQL command to be executed."
                   name="SqlCommand"
-                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
                 <property
                   dataType="System.String"
                   description="The variable that contains the SQL command to be executed."
@@ -3420,6 +3452,22 @@ where [refTable].[TruthId] = ?</property>
                       refId="Package\Data Flow Task\Trending% e TrendingFactor.Inputs[Flat File Destination Input].ExternalColumns[TrendingFactor]"
                       dataType="r8"
                       name="TrendingFactor" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\Trending% e TrendingFactor.Inputs[Flat File Destination Input].ExternalColumns[Count all]"
+                      dataType="ui8"
+                      name="Count all" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\Trending% e TrendingFactor.Inputs[Flat File Destination Input].ExternalColumns[TotIsTrending]"
+                      dataType="i8"
+                      name="TotIsTrending" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\Trending% e TrendingFactor.Inputs[Flat File Destination Input].ExternalColumns[TotIsFlopping]"
+                      dataType="i8"
+                      name="TotIsFlopping" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\Trending% e TrendingFactor.Inputs[Flat File Destination Input].ExternalColumns[IsTrump]"
+                      dataType="i4"
+                      name="IsTrump" />
                   </externalMetadataColumns>
                 </input>
               </inputs>
@@ -3647,19 +3695,19 @@ where [refTable].[TruthId] = ?</property>
     </DTS:Executable>
   </DTS:Executables>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
-<!--Questa sezione CDATA contiene le informazioni sul layout del pacchetto e include informazioni quali coordinate (x,y), larghezza e altezza.-->
-<!--Se si modifica manualmente la sezione e si commette un errore, è possibile eliminarla. -->
-<!--Sarà comunque possibile caricare manualmente il pacchetto, ma le informazioni precedenti sul layout verranno perse e gli elementi verranno nuovamente disposti nell'area di progettazione all'interno dell'apposita finestra.-->
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
 <Objects
   Version="8">
-  <!--Ogni nodo seguente conterrà proprietà che non influiscono sul comportamento di runtime.-->
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
   <Package
     design-time-name="Package">
     <LayoutInfo>
       <GraphLayout
         Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
         <NodeLayout
-          Size="151,42"
+          Size="151.111111111112,41.7777777777778"
           Id="Package\Data Flow Task"
           TopLeft="158.333327041732,61.8620709998713" />
       </GraphLayout>
@@ -3671,103 +3719,103 @@ where [refTable].[TruthId] = ?</property>
       <GraphLayout
         Capacity="64" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="107,42"
+          Size="107.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Sort 2"
           TopLeft="188,817.5" />
         <NodeLayout
-          Size="163,42"
+          Size="163.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Derived Column 1"
           TopLeft="379.333333333333,920.722222222223" />
         <NodeLayout
-          Size="155,42"
+          Size="155.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Conditional Split"
           TopLeft="401.333333333333,74.7777777777779" />
         <NodeLayout
-          Size="163,42"
+          Size="163.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Derived Column 2"
           TopLeft="372.833333333333,1089.77777777778" />
         <NodeLayout
-          Size="248,42"
+          Size="248,41.7777777777778"
           Id="Package\Data Flow Task\Trending% e TrendingFactor Trump"
           TopLeft="726.388888888889,1120.83333333333" />
         <NodeLayout
-          Size="164,42"
+          Size="164,41.7777777777778"
           Id="Package\Data Flow Task\Conditional Split 2"
           TopLeft="375.388888888889,1167.05555555556" />
         <NodeLayout
-          Size="153,42"
+          Size="152.888888888889,41.7777777777778"
           Id="Package\Data Flow Task\Derived Column"
           TopLeft="398.5,487.388888888889" />
         <NodeLayout
-          Size="107,42"
+          Size="107.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Sort 3"
           TopLeft="662,668.5" />
         <NodeLayout
-          Size="129,42"
+          Size="128.888888888889,41.7777777777778"
           Id="Package\Data Flow Task\Multicast 1"
           TopLeft="407,659.611111111111" />
         <NodeLayout
-          Size="122,42"
+          Size="121.777777777778,41.7777777777778"
           Id="Package\Data Flow Task\Lookup 1 1"
           TopLeft="893.722222222222,217.277777777778" />
         <NodeLayout
-          Size="130,42"
+          Size="129.777777777778,41.7777777777778"
           Id="Package\Data Flow Task\Merge Join"
           TopLeft="416.5,353.5" />
         <NodeLayout
-          Size="153,42"
+          Size="152.888888888889,41.7777777777778"
           Id="Package\Data Flow Task\Derived Column 4"
           TopLeft="405,144.055555555556" />
         <NodeLayout
-          Size="214,42"
+          Size="214.222222222223,41.7777777777778"
           Id="Package\Data Flow Task\Trending% e TrendingFactor"
           TopLeft="58,1114.33333333333" />
         <NodeLayout
-          Size="164,42"
+          Size="164,41.7777777777778"
           Id="Package\Data Flow Task\Conditional Split 1"
           TopLeft="396.388888888889,582.666666666667" />
         <NodeLayout
-          Size="139,42"
+          Size="139.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Merge Join 2"
           TopLeft="385,821.611111111111" />
         <NodeLayout
-          Size="163,42"
+          Size="163.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Derived Column 3"
           TopLeft="171,743.5" />
         <NodeLayout
-          Size="127,42"
+          Size="127.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Aggregate 1"
           TopLeft="166,214.5" />
         <NodeLayout
-          Size="98,42"
+          Size="97.7777777777778,41.7777777777778"
           Id="Package\Data Flow Task\Sort"
           TopLeft="154.5,335.111111111111" />
         <NodeLayout
-          Size="163,42"
+          Size="163.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Derived Column 3 1"
           TopLeft="865.277777777778,354.555555555556" />
         <NodeLayout
-          Size="120,42"
+          Size="120,41.7777777777778"
           Id="Package\Data Flow Task\Multicast"
           TopLeft="415.5,222" />
         <NodeLayout
-          Size="150,42"
+          Size="150.222222222223,41.7777777777778"
           Id="Package\Data Flow Task\OLE DB Source"
           TopLeft="397.277777777778,2.00000000000001" />
         <NodeLayout
-          Size="155,42"
+          Size="155.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Conditional Split 3"
           TopLeft="643.277777777778,219" />
         <NodeLayout
-          Size="127,42"
+          Size="127.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Aggregate"
           TopLeft="391.611111111111,1007" />
         <NodeLayout
-          Size="136,42"
+          Size="136,41.7777777777778"
           Id="Package\Data Flow Task\Aggregate 2"
           TopLeft="180,660.833333333333" />
         <NodeLayout
-          Size="107,42"
+          Size="107.111111111112,41.7777777777778"
           Id="Package\Data Flow Task\Sort 1"
           TopLeft="649,357.5" />
         <EdgeLayout
