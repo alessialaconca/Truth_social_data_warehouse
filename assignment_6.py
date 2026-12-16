@@ -13,6 +13,8 @@ conn = pyodbc.connect(
 )
 
 cursor = conn.cursor()
+
+# qui si può cambiare la query per scaricare; abbiamo messo 6%, può essere qualunque numero 5<x=<100
 cursor.execute("SELECT TOP 6 PERCENT * FROM events")
 
 columns = [col[0] for col in cursor.description]
