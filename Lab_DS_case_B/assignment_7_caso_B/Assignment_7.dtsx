@@ -5,14 +5,14 @@
   DTS:CreationName="Microsoft.Package"
   DTS:CreatorComputerName="UTENTE-Q3NL7IKE"
   DTS:CreatorName="UTENTE-Q3NL7IKE\LDS"
-  DTS:DTSID="{E4AD7F7E-A98C-4C8F-BC1C-89F5B8D3BFDA}"
+  DTS:DTSID="{246B158C-D922-447C-99AA-2510760CC0E9}"
   DTS:ExecutableType="Microsoft.Package"
   DTS:LastModifiedProductVersion="17.0.1016.0"
   DTS:LocaleID="1033"
-  DTS:ObjectName="Package"
+  DTS:ObjectName="Assignment_7"
   DTS:PackageType="5"
-  DTS:VersionBuild="75"
-  DTS:VersionGUID="{AD7CDDA6-1E3D-405E-8D66-E6A54A9FAD20}">
+  DTS:VersionBuild="78"
+  DTS:VersionGUID="{F1732CD4-5506-4ABA-9178-EAA0C05ACDF8}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -29,7 +29,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAC5cFvgTMgUGj5Vx9CtnD4XyrUM8nunTxbt9HQHVvs0gAAAAAAOgAAAAAIAACAAAACIFa8iY0sRFCag5Jk1e5F7iiG2kA+oFqZpQuIx3oBcLyAAAACbv2H6OEe9KGwJJD2pi0wSlSjO0SuOiOhZOlfOKrlkbEAAAAArZ7mBZZ6X3osNnqDjqlaJ+DJ/OdUJUU9IUrQba2NDfaUlSWeCPJbDlNCHpgecPz610awXJT9pYKKuSeEWI6lt</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABWyQmV3qoX8tGM+vHbfOYKHmnR+o51afVNpcwMRGTbCwAAAAAOgAAAAAIAACAAAAB5F40Peu/X8M3KUcZfEiK8sIg4k8oXggxNT8jvB8vvJCAAAABXqolXbDnS+XAPrrTU8tcfskb3upVVEDA8xMseBln/nkAAAACG+pdaRL1UxyMpjKiftNeYPTqxMvZ7K1yD2SZ/y3JA5Gxxti2McDm0Xu1TdWMuXjpB540U9iCNlFalEDRL1rLk</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -46,7 +46,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABRvNxgoSL66XlewCXHb0hj1QUG1Y8R8FvFzldnmCRrHQAAAAAOgAAAAAIAACAAAAD1iqPhBzw/xCvwoRccVyY8YsI5WOIQP3REfibxnNN3bCAAAACeNHh/5j3EBDtopImaJ15pszF7/zbJ8/x2JJ1yyd1r8EAAAACi05tYFNxnRqlEEv7Be9XLK7aOAQKx0mEfCJ6YXYNXrmOdZi3VQTp6EFCzFDGOD2G2g3TrigqXaz0QKgodUjEd</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAC/x3jYVx6mudO+esvISGFzOBzFp2tCEyOoZFhYq1plAwAAAAAOgAAAAAIAACAAAAAE/RZCZrekGkIKsmO8NoKVRVscU5zMd20QgLgrKBR/uCAAAABIAY19900LbtZ7wo3Q34Y8n090xSUBkIQgCKUBWWBmrUAAAAC6w4OuWatTBDSEjwgclzGbhjwsfeudavuVFvB5AaeED3yIRqDfAF/FkDHmZpIaLsG2BtC5LZigvmXo3njL98R4</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -63,7 +63,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAOIp67H2PyoAA6u5JOFXSYLE9+YL4ZYTar4873/tJ1jgAAAAAOgAAAAAIAACAAAAAJoZu9j5lXyyGSoXY4GSnpyfKRSUGvsFmxjdo9r37M5iAAAAA/N0KlyuegecKkJqMfrkwgl+46UMIc1KdkuVphBebbKUAAAADpDVtxJUYphflS6avyO5uLFU7xTIBoRNfAjHoS+S1jTvtATJ80C38xnYavYOHKZR03nQzZEvF0897vQBIeCLEj</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAtIUIjyPA2/853phkRjRf0NSiyg1zoEbHafTCNqvBLzwAAAAAOgAAAAAIAACAAAAC3UQ8NLeDEB+UX5I2+8m2lghvhMUor1V8leREMD7RtUiAAAABEYGypsFQYWq45tH2cbIVcvQbTw2X68WHQUrNFVgPpsEAAAADLH+Lp8ryHaP1TsicvCsvxzyGodrt1ux1UPvTbQ/ZHRsHBhh0A3v75ODtbhh0Hjlh1Fw1EMasnt5SYZ5AyhOO3</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -2688,11 +2688,6 @@ where [refTable].[truth_id] = ?</property>
                       cachedDataType="i4"
                       cachedName="FirstEventID"
                       lineageId="Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstEventID]" />
-                    <inputColumn
-                      refId="Package\Attività Flusso di dati\Suddivisione condizionale.Inputs[Input suddivisione condizionale].Columns[TruthIdFinale]"
-                      cachedDataType="i8"
-                      cachedName="TruthIdFinale"
-                      lineageId="Package\Attività Flusso di dati\Ricerca post.Outputs[Output corrispondenza ricerca].Columns[TruthIdFinale]" />
                   </inputColumns>
                   <externalMetadataColumns />
                 </input>
@@ -2712,13 +2707,13 @@ where [refTable].[truth_id] = ?</property>
                       containsID="true"
                       dataType="System.String"
                       description="Specifica l'espressione. Questa versione dell'espressione utilizza gli identificatori di derivazione anziché i nomi di colonna."
-                      name="Expression">(#{Package\Attività Flusso di dati\Conversione dati.Outputs[Output conversione dati].Columns[EventType]} == "CR" &amp;&amp; #{Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[event_id]} != #{Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstEventID]}) || #{Package\Attività Flusso di dati\Ricerca post.Outputs[Output corrispondenza ricerca].Columns[TruthIdFinale]} == 894768</property>
+                      name="Expression">#{Package\Attività Flusso di dati\Conversione dati.Outputs[Output conversione dati].Columns[EventType]} == "CR" &amp;&amp; #{Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[event_id]} != #{Package\Attività Flusso di dati\Ricerca.Outputs[Output corrispondenza ricerca].Columns[FirstEventID]}</property>
                     <property
                       containsID="true"
                       dataType="System.String"
                       description="Specifica la versione descrittiva dell'espressione. Questa versione dell'espressione utilizza i nomi di colonna."
                       expressionType="Notify"
-                      name="FriendlyExpression">(EventType == "CR" &amp;&amp; event_id != FirstEventID) || TruthIdFinale == 894768</property>
+                      name="FriendlyExpression">EventType == "CR" &amp;&amp; event_id != FirstEventID</property>
                     <property
                       dataType="System.Int32"
                       description="Specifica la posizione della condizione nell'elenco delle condizioni valutate dalla trasformazione. L'ordine di valutazione è crescente, dal valore più basso al più alto."
@@ -4899,18 +4894,6 @@ where [refTable].[truth_id] = ?</property>
       <GraphLayout
         Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="158,42"
-          Id="Package\Attività Flusso di dati\Origine OLE DB"
-          TopLeft="45,53.5" />
-        <NodeLayout
-          Size="215,42"
-          Id="Package\Attività Flusso di dati\Suddivisione condizionale 1"
-          TopLeft="16,380" />
-        <NodeLayout
-          Size="195,42"
-          Id="Package\Attività Flusso di dati\Destinazione OLE DB 1"
-          TopLeft="873,1657" />
-        <NodeLayout
           Size="123,42"
           Id="Package\Attività Flusso di dati\Multicast"
           TopLeft="575,1319" />
@@ -4927,13 +4910,13 @@ where [refTable].[truth_id] = ?</property>
           Id="Package\Attività Flusso di dati\Ricerca post"
           TopLeft="55,260.5" />
         <NodeLayout
-          Size="116,42"
-          Id="Package\Attività Flusso di dati\Ricerca"
-          TopLeft="83,697" />
-        <NodeLayout
           Size="198,42"
           Id="Package\Attività Flusso di dati\Suddivisione condizionale"
           TopLeft="44,812" />
+        <NodeLayout
+          Size="213,42"
+          Id="Package\Attività Flusso di dati\Colonna derivata Orario ET"
+          TopLeft="15.5,529" />
         <NodeLayout
           Size="171,42"
           Id="Package\Attività Flusso di dati\Colonna derivata 3"
@@ -4943,9 +4926,9 @@ where [refTable].[truth_id] = ?</property>
           Id="Package\Attività Flusso di dati\Colonna derivata"
           TopLeft="68,944" />
         <NodeLayout
-          Size="213,42"
-          Id="Package\Attività Flusso di dati\Colonna derivata Orario ET"
-          TopLeft="15.5,529" />
+          Size="215,42"
+          Id="Package\Attività Flusso di dati\Suddivisione condizionale 1"
+          TopLeft="16,380" />
         <NodeLayout
           Size="171,42"
           Id="Package\Attività Flusso di dati\Colonna derivata 2"
@@ -4959,9 +4942,21 @@ where [refTable].[truth_id] = ?</property>
           Id="Package\Attività Flusso di dati\Destinazione OLE DB"
           TopLeft="542,1716" />
         <NodeLayout
+          Size="195,42"
+          Id="Package\Attività Flusso di dati\Destinazione OLE DB 1"
+          TopLeft="873,1657" />
+        <NodeLayout
           Size="147,42"
           Id="Package\Attività Flusso di dati\Aggregazione"
           TopLeft="728,1409" />
+        <NodeLayout
+          Size="116,42"
+          Id="Package\Attività Flusso di dati\Ricerca"
+          TopLeft="83,697" />
+        <NodeLayout
+          Size="158,42"
+          Id="Package\Attività Flusso di dati\Origine OLE DB"
+          TopLeft="45,53.5" />
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Primo]"
           TopLeft="146,854">
@@ -5364,7 +5359,17 @@ where [refTable].[truth_id] = ?</property>
     </LayoutInfo>
   </TaskHost>
   <PipelineComponentMetadata
-    design-time-name="Package\Attività Flusso di dati\Origine OLE DB">
+    design-time-name="Package\Attività Flusso di dati\Ricerca post">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Attività Flusso di dati\Destinazione OLE DB">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -5390,7 +5395,7 @@ where [refTable].[truth_id] = ?</property>
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\Attività Flusso di dati\Ricerca post">
+    design-time-name="Package\Attività Flusso di dati\Ricerca">
     <Properties>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
@@ -5400,17 +5405,7 @@ where [refTable].[truth_id] = ?</property>
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\Attività Flusso di dati\Ricerca">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Attività Flusso di dati\Destinazione OLE DB">
+    design-time-name="Package\Attività Flusso di dati\Origine OLE DB">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -5594,6 +5589,14 @@ where [refTable].[truth_id] = ?</property>
       <GraphLayout
         Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
+          Size="188,42"
+          Id="Package\Primo Evento\Trasformazione cache"
+          TopLeft="88,586" />
+        <NodeLayout
+          Size="171,42"
+          Id="Package\Primo Evento\Conversione dati 1"
+          TopLeft="92,141" />
+        <NodeLayout
           Size="167,42"
           Id="Package\Primo Evento\Origine OLE DB 1"
           TopLeft="97,38" />
@@ -5605,36 +5608,6 @@ where [refTable].[truth_id] = ?</property>
           Size="140,42"
           Id="Package\Primo Evento\Ricerca post"
           TopLeft="110,235" />
-        <NodeLayout
-          Size="188,42"
-          Id="Package\Primo Evento\Trasformazione cache"
-          TopLeft="88,586" />
-        <NodeLayout
-          Size="171,42"
-          Id="Package\Primo Evento\Conversione dati 1"
-          TopLeft="92,141" />
-        <EdgeLayout
-          Id="Package\Primo Evento.Paths[Output origine OLE DB]"
-          TopLeft="179,80">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,61"
-              Start="0,0"
-              End="0,53.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,53.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
         <EdgeLayout
           Id="Package\Primo Evento.Paths[Output corrispondenza ricerca]"
           TopLeft="178.25,277">
@@ -5695,6 +5668,28 @@ where [refTable].[truth_id] = ?</property>
                   Capacity="5">
                   <mssgle:LineSegment
                     End="0,87.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Primo Evento.Paths[Output origine OLE DB]"
+          TopLeft="179,80">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,61"
+              Start="0,0"
+              End="0,53.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,53.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
