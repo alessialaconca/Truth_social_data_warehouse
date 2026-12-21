@@ -6,8 +6,8 @@ WITH
 	([Author].[User Id].[All], [Measures].[Likes Count])
 
 	MEMBER ma3_prev AS
-	SUM({[EventDatesDimension].[Gerarchia].CURRENTMEMBER.LAG(3) :
-		[EventDatesDimension].[Gerarchia].CURRENTMEMBER.LAG(1)},
+	SUM({[EventDatesDimension].[Month Id].CURRENTMEMBER.LAG(3) :
+		[EventDatesDimension].[Month Id].CURRENTMEMBER.LAG(1)},
 		month_likes) / 3
 
 	MEMBER spike_ratio AS
@@ -25,10 +25,10 @@ WITH
 --Unassigned not considered
 	SET peak_months AS
 	GENERATE([TruthsDimension].[Category].[Category] - {[TruthsDimension].[Category].&[Unassigned]},
-	TOPCOUNT(FILTER(([TruthsDimension].[Category].CURRENTMEMBER, [EventDatesDimension].[Gerarchia].[Month Id]), ma3_prev >= 500), 1, spike_ratio))
+	TOPCOUNT(FILTER(([TruthsDimension].[Category].CURRENTMEMBER, [EventDatesDimension].[Month Id].[Month Id]), ma3_prev >= 500 AND NOT ([EventDatesDimension].[Month Id].CURRENTMEMBER.LAG(3) IS NULL)), 1, spike_ratio))
 
-SELECT {month_likes, ma3_prev, spike_ratio, platform_spike, relative_spike, [Measures].[Likes Count], author_share} ON COLUMNS,
+SELECT {month_likes, ma3_prev, spike_ratio, relative_spike, author_share} ON COLUMNS,
 ORDER(GENERATE(peak_months,
-	TOPCOUNT(([TruthsDimension].[Category].CURRENTMEMBER,[EventDatesDimension].[Gerarchia].CURRENTMEMBER, [Author].[User Id].[User Id]),
+	TOPCOUNT(([TruthsDimension].[Category].CURRENTMEMBER,[EventDatesDimension].[Month Id].CURRENTMEMBER, [Author].[User Id].[User Id]),
 	1, [Measures].[Likes Count])), spike_ratio, BDESC) ON ROWS
 FROM [Cubo_Events]
