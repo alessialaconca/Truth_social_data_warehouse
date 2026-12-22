@@ -11,8 +11,8 @@
   DTS:LocaleID="1040"
   DTS:ObjectName="Assignment_13"
   DTS:PackageType="5"
-  DTS:VersionBuild="11"
-  DTS:VersionGUID="{C403046D-3ECF-4D5D-8F6E-6F34D8F7B938}">
+  DTS:VersionBuild="15"
+  DTS:VersionGUID="{3F47165E-B6E9-440E-BD6C-6F2FAAE1A3B5}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -29,7 +29,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAA9SA6HybwG7CqbgOagINw4srRc2+0Qk0lP5NU/MDZ0iAAAAAAOgAAAAAIAACAAAAD4RjeZAqUPvAu1mFhmja6dFAh3IhQxfhmVNkEByxwEOCAAAAB8IJWYUbrTSc3mjidY/M61tIa9SoJl22kl4qfvOQ3q80AAAADPnJPuTeeFgNCewJ+E9uU70v5Ko0qwXqajLUU0daGA8rjCRokoEklWQvEim5Ek9m99I3/MqXWqWhWIES5iFjV8</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3U2bZoSCu0qHqbWpbr4PHgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACbZcwGH1NhMTan7mLLP9C36OBQyWYSlXsO/HQsP1lQogAAAAAOgAAAAAIAACAAAABbfKbqo60CBed7wGX+S8BOAKsChOrtXMjoKGTzmPLnayAAAADHzzgole3dfb8WhccYPN3eWnjncxTiann0yFXGSjn3l0AAAADXVxbCuVO0MR+fi013OqdohRJDkTKZG1jZbLiCPQk52IPNkA7kasXJVx5z/tUdilh/5v4kQsuiGcC5z4G+PKxG</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -741,6 +741,95 @@
               </outputs>
             </component>
             <component
+              refId="Package\Attività Flusso di dati\Escludi Retruth"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Suddivisione condizionale;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Indirizza righe di dati a output diversi a seconda del contenuto dei dati. Usare le condizioni (espressioni SSIS) per specificare le righe da indirizzare. Ad esempio, separare i record da eliminare da quelli pronti per essere caricati oppure indirizzare unicamente un subset di record."
+              name="Escludi Retruth"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Escludi Retruth.Inputs[Input suddivisione condizionale]"
+                  description="Input della trasformazione Suddivisione condizionale"
+                  name="Input suddivisione condizionale">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Escludi Retruth.Inputs[Input suddivisione condizionale].Columns[IsRetruth]"
+                      cachedDataType="bool"
+                      cachedName="IsRetruth"
+                      lineageId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output corrispondenza ricerca].Columns[IsRetruth]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Escludi Retruth.Outputs[PostOriginali]"
+                  description="Output 1 della trasformazione Suddivisione condizionale"
+                  errorOrTruncationOperation="Calcolo"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="PostOriginali"
+                  synchronousInputId="Package\Attività Flusso di dati\Escludi Retruth.Inputs[Input suddivisione condizionale]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifica l'espressione. Questa versione dell'espressione utilizza gli identificatori di derivazione anziché i nomi di colonna."
+                      name="Expression">#{Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output corrispondenza ricerca].Columns[IsRetruth]} ==  FALSE </property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifica la versione descrittiva dell'espressione. Questa versione dell'espressione utilizza i nomi di colonna."
+                      expressionType="Notify"
+                      name="FriendlyExpression">IsRetruth ==  FALSE </property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifica la posizione della condizione nell'elenco delle condizioni valutate dalla trasformazione. L'ordine di valutazione è crescente, dal valore più basso al più alto."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Escludi Retruth.Outputs[Output predefinito suddivisione condizionale]"
+                  description="Output predefinito per la trasformazione Suddivisione condizionale"
+                  exclusionGroup="1"
+                  name="Output predefinito suddivisione condizionale"
+                  synchronousInputId="Package\Attività Flusso di dati\Escludi Retruth.Inputs[Input suddivisione condizionale]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Escludi Retruth.Outputs[Output errori suddivisione condizionale]"
+                  description="Output degli errori per la trasformazione Suddivisione condizionale"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori suddivisione condizionale"
+                  synchronousInputId="Package\Attività Flusso di dati\Escludi Retruth.Inputs[Input suddivisione condizionale]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Escludi Retruth.Outputs[Output errori suddivisione condizionale].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Escludi Retruth.Outputs[Output errori suddivisione condizionale].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Escludi Retruth.Outputs[Output errori suddivisione condizionale].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Escludi Retruth.Outputs[Output errori suddivisione condizionale].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
               refId="Package\Attività Flusso di dati\Filtro Hashtag"
               componentClassID="Microsoft.ConditionalSplit"
               contactInfo="Suddivisione condizionale;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
@@ -828,6 +917,95 @@
                       refId="Package\Attività Flusso di dati\Filtro Hashtag.Outputs[Output errori suddivisione condizionale].Columns[ErrorColumn]"
                       dataType="i4"
                       lineageId="Package\Attività Flusso di dati\Filtro Hashtag.Outputs[Output errori suddivisione condizionale].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Filtro Solo CR"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Suddivisione condizionale;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Indirizza righe di dati a output diversi a seconda del contenuto dei dati. Usare le condizioni (espressioni SSIS) per specificare le righe da indirizzare. Ad esempio, separare i record da eliminare da quelli pronti per essere caricati oppure indirizzare unicamente un subset di record."
+              name="Filtro Solo CR"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Filtro Solo CR.Inputs[Input suddivisione condizionale]"
+                  description="Input della trasformazione Suddivisione condizionale"
+                  name="Input suddivisione condizionale">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Filtro Solo CR.Inputs[Input suddivisione condizionale].Columns[NumCR]"
+                      cachedDataType="i8"
+                      cachedName="NumCR"
+                      lineageId="Package\Attività Flusso di dati\PostStats.Outputs[Output aggregazione 1].Columns[NumCR]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Filtro Solo CR.Outputs[PostConCR]"
+                  description="Output 1 della trasformazione Suddivisione condizionale"
+                  errorOrTruncationOperation="Calcolo"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="PostConCR"
+                  synchronousInputId="Package\Attività Flusso di dati\Filtro Solo CR.Inputs[Input suddivisione condizionale]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifica l'espressione. Questa versione dell'espressione utilizza gli identificatori di derivazione anziché i nomi di colonna."
+                      name="Expression">#{Package\Attività Flusso di dati\PostStats.Outputs[Output aggregazione 1].Columns[NumCR]} &gt; 0</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifica la versione descrittiva dell'espressione. Questa versione dell'espressione utilizza i nomi di colonna."
+                      expressionType="Notify"
+                      name="FriendlyExpression">NumCR &gt; 0</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifica la posizione della condizione nell'elenco delle condizioni valutate dalla trasformazione. L'ordine di valutazione è crescente, dal valore più basso al più alto."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Filtro Solo CR.Outputs[Output predefinito suddivisione condizionale]"
+                  description="Output predefinito per la trasformazione Suddivisione condizionale"
+                  exclusionGroup="1"
+                  name="Output predefinito suddivisione condizionale"
+                  synchronousInputId="Package\Attività Flusso di dati\Filtro Solo CR.Inputs[Input suddivisione condizionale]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Filtro Solo CR.Outputs[Output errori suddivisione condizionale]"
+                  description="Output degli errori per la trasformazione Suddivisione condizionale"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori suddivisione condizionale"
+                  synchronousInputId="Package\Attività Flusso di dati\Filtro Solo CR.Inputs[Input suddivisione condizionale]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Filtro Solo CR.Outputs[Output errori suddivisione condizionale].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Filtro Solo CR.Outputs[Output errori suddivisione condizionale].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Filtro Solo CR.Outputs[Output errori suddivisione condizionale].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Filtro Solo CR.Outputs[Output errori suddivisione condizionale].Columns[ErrorColumn]"
                       name="ErrorColumn"
                       specialFlags="2" />
                   </outputColumns>
@@ -931,6 +1109,28 @@
                           description="Espressione descrittiva colonna derivata"
                           expressionType="Notify"
                           name="FriendlyExpression">EventType == "REP" ? 1 : 0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Flag Eventi.Outputs[Output colonna derivata].Columns[IsCreation]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\Flag Eventi.Outputs[Output colonna derivata].Columns[IsCreation]"
+                      name="IsCreation"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">#{Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB].Columns[EventType]} == "CR" ? 1 : 0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">EventType == "CR" ? 1 : 0</property>
                       </properties>
                     </outputColumn>
                   </outputColumns>
@@ -1267,6 +1467,163 @@
                           name="AggregationComparisonFlags">0</property>
                       </properties>
                     </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Lookup Truths_IS"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Ricerca;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;6"
+              description="Crea un join delle colonne aggiuntive al flusso di dati cercando valori in una tabella. Ad esempio, creare un join della colonna 'employee id' alla tabella dei dipendenti per ottenere data di assunzione e nome del dipendente. Questa trasformazione è consigliata quando la memoria disponibile è sufficiente per la tabella di ricerca."
+              name="Lookup Truths_IS"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifica l'istruzione SQL che genera la tabella di ricerca."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [dbo].[Truths_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [dbo].[Truths_IS]) [refTable]
+where [refTable].[TruthId] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il tipo di connessione utilizzata per accedere al set di dati di riferimento."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il tipo di cache della tabella di ricerca."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il modo in cui la trasformazione Ricerca gestisce le righe senza voci corrispondenti nel set di dati di riferimento."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">1</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la percentuale della cache allocata per le righe senza voci corrispondenti nel set di dati di riferimento."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Utilizzo massimo della memoria per la cache dei riferimenti in una piattaforma a 32 bit."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Utilizzo massimo della memoria per la cache dei riferimenti in una piattaforma a 64 bit."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indica se fare riferimento ai metadati in un formato XML."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="TruthId" dataType="DT_I8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="IsRetruth" dataType="DT_BOOL" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="IsReply" dataType="DT_BOOL" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="OriginalTruth" dataType="DT_I8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="TruthRetruthed" dataType="DT_I8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="Category" dataType="DT_WSTR" length="100" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifica l'elenco di identificatori di derivazione corrispondenti ai parametri utilizzati dall'istruzione SQL nella proprietà SQLCommand. Le voci nell'elenco sono separate da punti e virgola."
+                  name="ParameterMap">#{Package\Attività Flusso di dati\PostStats.Outputs[Output aggregazione 1].Columns[TruthId]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determina se le chiavi duplicate nei dati di riferimento devono essere considerate come errori in caso di utilizzo della modalità di Full cache."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Attività Flusso di dati\Lookup Truths_IS.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+                  description="Gestione connessione utilizzata per accedere ai dati di ricerca."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Lookup Truths_IS.Inputs[Input ricerca]"
+                  name="Input ricerca">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Lookup Truths_IS.Inputs[Input ricerca].Columns[TruthId]"
+                      cachedDataType="i8"
+                      cachedName="TruthId"
+                      lineageId="Package\Attività Flusso di dati\PostStats.Outputs[Output aggregazione 1].Columns[TruthId]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifica la colonna nella tabella di riferimento a cui viene unita in join una colonna."
+                          name="JoinToReferenceColumn">TruthId</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output corrispondenza ricerca]"
+                  errorOrTruncationOperation="Ricerca"
+                  exclusionGroup="1"
+                  name="Output corrispondenza ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup Truths_IS.Inputs[Input ricerca]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output corrispondenza ricerca].Columns[IsRetruth]"
+                      dataType="bool"
+                      errorOrTruncationOperation="Copia colonna"
+                      lineageId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output corrispondenza ricerca].Columns[IsRetruth]"
+                      name="IsRetruth"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
+                          name="CopyFromReferenceColumn">IsRetruth</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output nessuna corrispondenza ricerca]"
+                  description="Output ricerca che gestisce le righe senza voci corrispondenti nel set di dati di riferimento. Usare questo output quando la proprietà NoMatchBehavior è impostata su &quot;Invia le righe senza voci corrispondenti all'output nessuna corrispondenza&quot;."
+                  exclusionGroup="1"
+                  name="Output nessuna corrispondenza ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup Truths_IS.Inputs[Input ricerca]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output errori ricerca]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup Truths_IS.Inputs[Input ricerca]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output errori ricerca].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output errori ricerca].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output errori ricerca].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output errori ricerca].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
                   </outputColumns>
                   <externalMetadataColumns />
                 </output>
@@ -1822,13 +2179,13 @@
                           containsID="true"
                           dataType="System.String"
                           description="Espressione colonna derivata"
-                          name="Expression">((DT_R8)(#{Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1].Columns[NumTrending]} - #{Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1].Columns[NumFlopping]})) / (DT_R8)#{Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1].Columns[NumPosts]}</property>
+                          name="Expression">(#{Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1].Columns[NumTrending]} + #{Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1].Columns[NumFlopping]}) == 0 ? 0.0 : ((DT_R8)(#{Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1].Columns[NumTrending]} - #{Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1].Columns[NumFlopping]})) / (DT_R8)(#{Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1].Columns[NumTrending]} + #{Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1].Columns[NumFlopping]})</property>
                         <property
                           containsID="true"
                           dataType="System.String"
                           description="Espressione descrittiva colonna derivata"
                           expressionType="Notify"
-                          name="FriendlyExpression">((DT_R8)(NumTrending - NumFlopping)) / (DT_R8)NumPosts</property>
+                          name="FriendlyExpression">(NumTrending + NumFlopping) == 0 ? 0.0 : ((DT_R8)(NumTrending - NumFlopping)) / (DT_R8)(NumTrending + NumFlopping)</property>
                       </properties>
                     </outputColumn>
                   </outputColumns>
@@ -1931,6 +2288,11 @@
                       cachedDataType="i4"
                       cachedName="IsReply"
                       lineageId="Package\Attività Flusso di dati\Flag Eventi.Outputs[Output colonna derivata].Columns[IsReply]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\PostStats.Inputs[Input aggregazione 1].Columns[IsCreation]"
+                      cachedDataType="i4"
+                      cachedName="IsCreation"
+                      lineageId="Package\Attività Flusso di dati\Flag Eventi.Outputs[Output colonna derivata].Columns[IsCreation]" />
                   </inputColumns>
                   <externalMetadataColumns />
                 </input>
@@ -2119,6 +2481,32 @@
                           dataType="System.Int32"
                           description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
                           name="AggregationColumnId">#{Package\Attività Flusso di dati\Flag Eventi.Outputs[Output colonna derivata].Columns[IsReply]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\PostStats.Outputs[Output aggregazione 1].Columns[NumCR]"
+                      dataType="i8"
+                      lineageId="Package\Attività Flusso di dati\PostStats.Outputs[Output aggregazione 1].Columns[NumCR]"
+                      name="NumCR">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\Flag Eventi.Outputs[Output colonna derivata].Columns[IsCreation]}</property>
                         <property
                           dataType="System.Int32"
                           description="Specifica il tipo di aggregazione."
@@ -2982,19 +3370,19 @@
           <paths>
             <path
               refId="Package\Attività Flusso di dati.Paths[Output aggregazione 1]"
-              endId="Package\Attività Flusso di dati\Sort per Autore.Inputs[Input ordinamento]"
-              name="Output aggregazione 1"
-              startId="Package\Attività Flusso di dati\PostStats.Outputs[Output aggregazione 1]" />
-            <path
-              refId="Package\Attività Flusso di dati.Paths[Output aggregazione 11]"
               endId="Package\Attività Flusso di dati\Deviazione Standard.Inputs[Input colonna derivata]"
               name="Output aggregazione 1"
               startId="Package\Attività Flusso di dati\AuthorStats.Outputs[Output aggregazione 1]" />
             <path
-              refId="Package\Attività Flusso di dati.Paths[Output aggregazione 12]"
+              refId="Package\Attività Flusso di dati.Paths[Output aggregazione 11]"
               endId="Package\Attività Flusso di dati\Filtro Hashtag.Inputs[Input suddivisione condizionale]"
               name="Output aggregazione 1"
               startId="Package\Attività Flusso di dati\Hashtags Stats.Outputs[Output aggregazione 1]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output aggregazione 12]"
+              endId="Package\Attività Flusso di dati\Filtro Solo CR.Inputs[Input suddivisione condizionale]"
+              name="Output aggregazione 1"
+              startId="Package\Attività Flusso di dati\PostStats.Outputs[Output aggregazione 1]" />
             <path
               refId="Package\Attività Flusso di dati.Paths[Output colonna derivata]"
               endId="Package\Attività Flusso di dati\PostStats.Inputs[Input aggregazione 1]"
@@ -3020,6 +3408,11 @@
               endId="Package\Attività Flusso di dati\Sort Finale.Inputs[Input ordinamento]"
               name="Output colonna derivata"
               startId="Package\Attività Flusso di dati\Percentuali &amp; Factor.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output corrispondenza ricerca]"
+              endId="Package\Attività Flusso di dati\Escludi Retruth.Inputs[Input suddivisione condizionale]"
+              name="Output corrispondenza ricerca"
+              startId="Package\Attività Flusso di dati\Lookup Truths_IS.Outputs[Output corrispondenza ricerca]" />
             <path
               refId="Package\Attività Flusso di dati.Paths[Output merge join]"
               endId="Package\Attività Flusso di dati\Classificazione Post.Inputs[Input colonna derivata]"
@@ -3056,6 +3449,16 @@
               name="Output origine OLE DB"
               startId="Package\Attività Flusso di dati\Origine OLE DB.Outputs[Output origine OLE DB]" />
             <path
+              refId="Package\Attività Flusso di dati.Paths[PostConCR]"
+              endId="Package\Attività Flusso di dati\Lookup Truths_IS.Inputs[Input ricerca]"
+              name="PostConCR"
+              startId="Package\Attività Flusso di dati\Filtro Solo CR.Outputs[PostConCR]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[PostOriginali]"
+              endId="Package\Attività Flusso di dati\Sort per Autore.Inputs[Input ordinamento]"
+              name="PostOriginali"
+              startId="Package\Attività Flusso di dati\Escludi Retruth.Outputs[PostOriginali]" />
+            <path
               refId="Package\Attività Flusso di dati.Paths[ValidHashtags]"
               endId="Package\Attività Flusso di dati\Percentuali &amp; Factor.Inputs[Input colonna derivata]"
               name="ValidHashtags"
@@ -3088,15 +3491,75 @@
     design-time-name="Package\Attività Flusso di dati">
     <LayoutInfo>
       <GraphLayout
-        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        Capacity="64" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="152,42"
           Id="Package\Attività Flusso di dati\Origine OLE DB"
           TopLeft="276.5,166.5" />
         <NodeLayout
+          Size="145,42"
+          Id="Package\Attività Flusso di dati\Quadrato Like"
+          TopLeft="389,1209" />
+        <NodeLayout
+          Size="129,42"
+          Id="Package\Attività Flusso di dati\Merge join"
+          TopLeft="550,1538" />
+        <NodeLayout
+          Size="120,42"
+          Id="Package\Attività Flusso di dati\Multicast"
+          TopLeft="497,1072" />
+        <NodeLayout
+          Size="175,42"
+          Id="Package\Attività Flusso di dati\Deviazione Standard"
+          TopLeft="69,1342" />
+        <NodeLayout
           Size="131,42"
           Id="Package\Attività Flusso di dati\Flag Eventi"
           TopLeft="263.5,335.5" />
+        <NodeLayout
+          Size="170,42"
+          Id="Package\Attività Flusso di dati\Classificazione Post"
+          TopLeft="597,1865" />
+        <NodeLayout
+          Size="129,42"
+          Id="Package\Attività Flusso di dati\Sort Finale"
+          TopLeft="506,2210" />
+        <NodeLayout
+          Size="142,42"
+          Id="Package\Attività Flusso di dati\Filtro Solo CR"
+          TopLeft="263,610" />
+        <NodeLayout
+          Size="122,42"
+          Id="Package\Attività Flusso di dati\PostStats"
+          TopLeft="257,471" />
+        <NodeLayout
+          Size="149,42"
+          Id="Package\Attività Flusso di dati\Hashtags Stats"
+          TopLeft="424,1947" />
+        <NodeLayout
+          Size="174,42"
+          Id="Package\Attività Flusso di dati\Percentuali &amp; Factor"
+          TopLeft="547,2135" />
+        <NodeLayout
+          Size="174,42"
+          Id="Package\Attività Flusso di dati\Destinazione file flat"
+          TopLeft="493,2286" />
+        <NodeLayout
+          Size="114,42"
+          Id="Package\Attività Flusso di dati\Sort SX"
+          TopLeft="85,1431" />
+        <NodeLayout
+          Size="145,42"
+          Id="Package\Attività Flusso di dati\Filtro Hashtag"
+          TopLeft="633,2018" />
+        <NodeLayout
+          Size="134,42"
+          Id="Package\Attività Flusso di dati\AuthorStats"
+          TopLeft="397,1295" />
+        <NodeLayout
+          Size="151,42"
+          Id="Package\Attività Flusso di dati\Sort per Autore"
+          TopLeft="481,956" />
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Output origine OLE DB]"
           TopLeft="352.5,208.5">
@@ -3131,10 +3594,322 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="122,42"
-          Id="Package\Attività Flusso di dati\PostStats"
-          TopLeft="257,471" />
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output ordinamento2]"
+          TopLeft="570.5,2252">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="9.5,34"
+              Start="0,0"
+              End="9.5,26.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13"
+                    Point2="0,17"
+                    Point3="4,17" />
+                  <mssgle:LineSegment
+                    End="5.5,17" />
+                  <mssgle:CubicBezierSegment
+                    Point1="5.5,17"
+                    Point2="9.5,17"
+                    Point3="9.5,21" />
+                  <mssgle:LineSegment
+                    End="9.5,26.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output ordinamento1]"
+          TopLeft="142,1473">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="452.333333333333,65"
+              Start="0,0"
+              End="452.333333333333,57.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,34.5222052067381" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,34.5222052067381"
+                    Point2="0,38.5222052067381"
+                    Point3="4,38.5222052067381" />
+                  <mssgle:LineSegment
+                    End="448.333333333333,38.5222052067381" />
+                  <mssgle:CubicBezierSegment
+                    Point1="448.333333333333,38.5222052067381"
+                    Point2="452.333333333333,38.5222052067381"
+                    Point3="452.333333333333,42.5222052067381" />
+                  <mssgle:LineSegment
+                    End="452.333333333333,57.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output ordinamento]"
+          TopLeft="556.75,998">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,74"
+              Start="0,0"
+              End="0,66.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,66.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output multicast 2]"
+          TopLeft="575.666666666667,1114">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="59,424"
+              Start="0,0"
+              End="59,416.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,208.238828389035" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,208.238828389035"
+                    Point2="0,212.238828389035"
+                    Point3="4,212.238828389035" />
+                  <mssgle:LineSegment
+                    End="55,212.238828389035" />
+                  <mssgle:CubicBezierSegment
+                    Point1="55,212.238828389035"
+                    Point2="59,212.238828389035"
+                    Point3="59,216.238828389035" />
+                  <mssgle:LineSegment
+                    End="59,416.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output multicast 1]"
+          TopLeft="557,1114">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-95.5,95"
+              Start="0,0"
+              End="-95.5,87.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,43.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,43.5"
+                    Point2="0,47.5"
+                    Point3="-4,47.5" />
+                  <mssgle:LineSegment
+                    End="-91.5,47.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-91.5,47.5"
+                    Point2="-95.5,47.5"
+                    Point3="-95.5,51.5" />
+                  <mssgle:LineSegment
+                    End="-95.5,87.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output merge join]"
+          TopLeft="614.5,1580">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="67.5,285"
+              Start="0,0"
+              End="67.5,277.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,138.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,138.5"
+                    Point2="0,142.5"
+                    Point3="4,142.5" />
+                  <mssgle:LineSegment
+                    End="63.5,142.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="63.5,142.5"
+                    Point2="67.5,142.5"
+                    Point3="67.5,146.5" />
+                  <mssgle:LineSegment
+                    End="67.5,277.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata4]"
+          TopLeft="634,2177">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-63.5,33"
+              Start="0,0"
+              End="-63.5,25.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,12.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,12.5"
+                    Point2="0,16.5"
+                    Point3="-4,16.5" />
+                  <mssgle:LineSegment
+                    End="-59.5,16.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-59.5,16.5"
+                    Point2="-63.5,16.5"
+                    Point3="-63.5,20.5" />
+                  <mssgle:LineSegment
+                    End="-63.5,25.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
+          TopLeft="682,1907">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-183.5,40"
+              Start="0,0"
+              End="-183.5,32.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,16" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,16"
+                    Point2="0,20"
+                    Point3="-4,20" />
+                  <mssgle:LineSegment
+                    End="-179.5,20" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-179.5,20"
+                    Point2="-183.5,20"
+                    Point3="-183.5,24" />
+                  <mssgle:LineSegment
+                    End="-183.5,32.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
+          TopLeft="156.5,1384">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-14.5,47"
+              Start="0,0"
+              End="-14.5,39.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,19.5"
+                    Point2="0,23.5"
+                    Point3="-4,23.5" />
+                  <mssgle:LineSegment
+                    End="-10.5,23.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-10.5,23.5"
+                    Point2="-14.5,23.5"
+                    Point3="-14.5,27.5" />
+                  <mssgle:LineSegment
+                    End="-14.5,39.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
+          TopLeft="462.75,1251">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,44"
+              Start="0,0"
+              End="0,36.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,36.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Output colonna derivata]"
           TopLeft="329,377.5">
@@ -3169,44 +3944,32 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="151,42"
-          Id="Package\Attività Flusso di dati\Sort per Autore"
-          TopLeft="253,581" />
-        <NodeLayout
-          Size="120,42"
-          Id="Package\Attività Flusso di dati\Multicast"
-          TopLeft="269,697" />
-        <NodeLayout
-          Size="145,42"
-          Id="Package\Attività Flusso di dati\Quadrato Like"
-          TopLeft="161,834" />
         <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 1]"
+          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 12]"
           TopLeft="318,513">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="10.5,68"
+              EndConnector="16,97"
               Start="0,0"
-              End="10.5,60.5">
+              End="16,89.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,30" />
+                    End="0,44.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,30"
-                    Point2="0,34"
-                    Point3="4,34" />
+                    Point1="0,44.5"
+                    Point2="0,48.5"
+                    Point3="4,48.5" />
                   <mssgle:LineSegment
-                    End="6.5,34" />
+                    End="12,48.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="6.5,34"
-                    Point2="10.5,34"
-                    Point3="10.5,38" />
+                    Point1="12,48.5"
+                    Point2="16,48.5"
+                    Point3="16,52.5" />
                   <mssgle:LineSegment
-                    End="10.5,60.5" />
+                    End="16,89.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -3215,319 +3978,9 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output ordinamento]"
-          TopLeft="328.75,623">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,74"
-              Start="0,0"
-              End="0,66.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,66.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output multicast 1]"
-          TopLeft="329,739">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-95.5,95"
-              Start="0,0"
-              End="-95.5,87.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,43.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,43.5"
-                    Point2="0,47.5"
-                    Point3="-4,47.5" />
-                  <mssgle:LineSegment
-                    End="-91.5,47.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-91.5,47.5"
-                    Point2="-95.5,47.5"
-                    Point3="-95.5,51.5" />
-                  <mssgle:LineSegment
-                    End="-95.5,87.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="134,42"
-          Id="Package\Attività Flusso di dati\AuthorStats"
-          TopLeft="169,920" />
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
-          TopLeft="234.75,876">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,44"
-              Start="0,0"
-              End="0,36.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,36.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="175,42"
-          Id="Package\Attività Flusso di dati\Deviazione Standard"
-          TopLeft="171,998" />
         <EdgeLayout
           Id="Package\Attività Flusso di dati.Paths[Output aggregazione 11]"
-          TopLeft="236,962">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="22.5,36"
-              Start="0,0"
-              End="22.5,28.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,14" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,14"
-                    Point2="0,18"
-                    Point3="4,18" />
-                  <mssgle:LineSegment
-                    End="18.5,18" />
-                  <mssgle:CubicBezierSegment
-                    Point1="18.5,18"
-                    Point2="22.5,18"
-                    Point3="22.5,22" />
-                  <mssgle:LineSegment
-                    End="22.5,28.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="114,42"
-          Id="Package\Attività Flusso di dati\Sort SX"
-          TopLeft="187,1087" />
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
-          TopLeft="258.5,1040">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-14.5,47"
-              Start="0,0"
-              End="-14.5,39.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,19.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,19.5"
-                    Point2="0,23.5"
-                    Point3="-4,23.5" />
-                  <mssgle:LineSegment
-                    End="-10.5,23.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-10.5,23.5"
-                    Point2="-14.5,23.5"
-                    Point3="-14.5,27.5" />
-                  <mssgle:LineSegment
-                    End="-14.5,39.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="129,42"
-          Id="Package\Attività Flusso di dati\Merge join"
-          TopLeft="582,1164" />
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output multicast 2]"
-          TopLeft="347.666666666667,739">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="319,425"
-              Start="0,0"
-              End="319,417.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,208.739391663537" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,208.739391663537"
-                    Point2="0,212.739391663537"
-                    Point3="4,212.739391663537" />
-                  <mssgle:LineSegment
-                    End="315,212.739391663537" />
-                  <mssgle:CubicBezierSegment
-                    Point1="315,212.739391663537"
-                    Point2="319,212.739391663537"
-                    Point3="319,216.739391663537" />
-                  <mssgle:LineSegment
-                    End="319,417.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output ordinamento1]"
-          TopLeft="244,1129">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="382.333333333333,35"
-              Start="0,0"
-              End="382.333333333333,27.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,16.7427258805513" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,16.7427258805513"
-                    Point2="0,20.7427258805513"
-                    Point3="4,20.7427258805513" />
-                  <mssgle:LineSegment
-                    End="378.333333333333,20.7427258805513" />
-                  <mssgle:CubicBezierSegment
-                    Point1="378.333333333333,20.7427258805513"
-                    Point2="382.333333333333,20.7427258805513"
-                    Point3="382.333333333333,24.7427258805513" />
-                  <mssgle:LineSegment
-                    End="382.333333333333,27.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="170,42"
-          Id="Package\Attività Flusso di dati\Classificazione Post"
-          TopLeft="575,1278" />
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output merge join]"
-          TopLeft="646.5,1206">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="13.5,72"
-              Start="0,0"
-              End="13.5,64.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,32" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,32"
-                    Point2="0,36"
-                    Point3="4,36" />
-                  <mssgle:LineSegment
-                    End="9.5,36" />
-                  <mssgle:CubicBezierSegment
-                    Point1="9.5,36"
-                    Point2="13.5,36"
-                    Point3="13.5,40" />
-                  <mssgle:LineSegment
-                    End="13.5,64.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="149,42"
-          Id="Package\Attività Flusso di dati\Hashtags Stats"
-          TopLeft="402,1360" />
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
-          TopLeft="660,1320">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-183.5,40"
-              Start="0,0"
-              End="-183.5,32.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,16" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,16"
-                    Point2="0,20"
-                    Point3="-4,20" />
-                  <mssgle:LineSegment
-                    End="-179.5,20" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-179.5,20"
-                    Point2="-183.5,20"
-                    Point3="-183.5,24" />
-                  <mssgle:LineSegment
-                    End="-183.5,32.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="145,42"
-          Id="Package\Attività Flusso di dati\Filtro Hashtag"
-          TopLeft="611,1431" />
-        <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 12]"
-          TopLeft="476.5,1402">
+          TopLeft="498.5,1989">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -3559,120 +4012,190 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="174,42"
-          Id="Package\Attività Flusso di dati\Percentuali &amp; Factor"
-          TopLeft="526,1544" />
         <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[ValidHashtags]"
-          TopLeft="683.5,1473">
+          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 1]"
+          TopLeft="397,1316">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-70.5,71"
+              EndConnector="-153,47"
               Start="0,0"
-              End="-70.5,63.5">
+              End="-145.5,47">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,31.5" />
+                    End="-72.5,0" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,31.5"
-                    Point2="0,35.5"
-                    Point3="-4,35.5" />
+                    Point1="-72.5,0"
+                    Point2="-76.5,0"
+                    Point3="-76.5,4" />
                   <mssgle:LineSegment
-                    End="-66.5,35.5" />
+                    End="-76.5,43" />
                   <mssgle:CubicBezierSegment
-                    Point1="-66.5,35.5"
-                    Point2="-70.5,35.5"
-                    Point3="-70.5,39.5" />
+                    Point1="-76.5,43"
+                    Point2="-76.5,47"
+                    Point3="-80.5,47" />
                   <mssgle:LineSegment
-                    End="-70.5,63.5" />
+                    End="-145.5,47" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[ValidHashtags]"
+          TopLeft="705.5,2060">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-71.5,75"
+              Start="0,0"
+              End="-71.5,67.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,33.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,33.5"
+                    Point2="0,37.5"
+                    Point3="-4,37.5" />
+                  <mssgle:LineSegment
+                    End="-67.5,37.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-67.5,37.5"
+                    Point2="-71.5,37.5"
+                    Point3="-71.5,41.5" />
+                  <mssgle:LineSegment
+                    End="-71.5,67.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-67.15076171875,40.5,63.8015234375,11.6630859375"
+              BoundingBox="-67.65076171875,42.5,63.8015234375,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="129,42"
-          Id="Package\Attività Flusso di dati\Sort Finale"
-          TopLeft="484,1623" />
+          Size="162,42"
+          Id="Package\Attività Flusso di dati\Lookup Truths_IS"
+          TopLeft="236,727" />
         <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata4]"
-          TopLeft="613,1586">
+          Id="Package\Attività Flusso di dati.Paths[PostConCR]"
+          TopLeft="334,652">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-64.5,37"
+              EndConnector="-17,75"
               Start="0,0"
-              End="-64.5,29.5">
+              End="-17,67.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,14.5" />
+                    End="0,33.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,14.5"
-                    Point2="0,18.5"
-                    Point3="-4,18.5" />
+                    Point1="0,33.5"
+                    Point2="0,37.5"
+                    Point3="-4,37.5" />
                   <mssgle:LineSegment
-                    End="-60.5,18.5" />
+                    End="-13,37.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="-60.5,18.5"
-                    Point2="-64.5,18.5"
-                    Point3="-64.5,22.5" />
+                    Point1="-13,37.5"
+                    Point2="-17,37.5"
+                    Point3="-17,41.5" />
                   <mssgle:LineSegment
-                    End="-64.5,29.5" />
+                    End="-17,67.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="-33.19994140625,42.5,49.3998828125,9.5537109375"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="174,42"
-          Id="Package\Attività Flusso di dati\Destinazione file flat"
-          TopLeft="471,1699" />
+          Size="150,42"
+          Id="Package\Attività Flusso di dati\Escludi Retruth"
+          TopLeft="177,908" />
         <EdgeLayout
-          Id="Package\Attività Flusso di dati.Paths[Output ordinamento2]"
-          TopLeft="548.5,1665">
+          Id="Package\Attività Flusso di dati.Paths[Output corrispondenza ricerca]"
+          TopLeft="317,769">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="9.5,34"
+              EndConnector="-65,139"
               Start="0,0"
-              End="9.5,26.5">
+              End="-65,131.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,13" />
+                    End="0,65.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,13"
-                    Point2="0,17"
-                    Point3="4,17" />
+                    Point1="0,65.5"
+                    Point2="0,69.5"
+                    Point3="-4,69.5" />
                   <mssgle:LineSegment
-                    End="5.5,17" />
+                    End="-61,69.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="5.5,17"
-                    Point2="9.5,17"
-                    Point3="9.5,21" />
+                    Point1="-61,69.5"
+                    Point2="-65,69.5"
+                    Point3="-65,73.5" />
                   <mssgle:LineSegment
-                    End="9.5,26.5" />
+                    End="-65,131.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="-99.28587890625,74.5,133.5717578125,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[PostOriginali]"
+          TopLeft="327,929">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="154,48"
+              Start="0,0"
+              End="146.5,48">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="73,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="73,0"
+                    Point2="77,0"
+                    Point3="77,4" />
+                  <mssgle:LineSegment
+                    End="77,44" />
+                  <mssgle:CubicBezierSegment
+                    Point1="77,44"
+                    Point2="77,48"
+                    Point3="81,48" />
+                  <mssgle:LineSegment
+                    End="146.5,48" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="49.2111328125,-17.6630859375,55.577734375,11.6630859375"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -3688,6 +4211,29 @@
         <Name>TableInfoObjectType</Name>
         <Value
           type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Attività Flusso di dati\Lookup Truths_IS">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[Truths_IS]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:int">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
       </Property>
     </Properties>
   </PipelineComponentMetadata>
